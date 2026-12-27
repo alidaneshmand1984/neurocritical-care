@@ -1,0 +1,23 @@
+{
+  "name": "Neurocritical Care — Attending Brief",
+  "short_name": "Neuro ICU",
+  "description": "Fellowship-level daily 10-minute continuing education brief for attending neurointensivists.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F6F5F0",
+  "theme_color": "#0B4F5A",
+  "icons": [
+    {
+      "src": "./logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

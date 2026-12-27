@@ -202,7 +202,7 @@ export default function App() {
             onClick={() => setActiveTab('brief')}
             aria-label="Neurocritical Care home"
           >
-            <BrandLogo size={34} />
+            <BrandLogo size={38} />
             <div className="brand-text">
               <span className="brand-name">Neurocritical Care</span>
               <span className="brand-tagline">Attending Rounds CME</span>
