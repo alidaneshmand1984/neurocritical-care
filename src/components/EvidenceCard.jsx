@@ -65,7 +65,7 @@ export function EvidenceCard({
           <span className="card-index">01</span>
           <span className="card-kicker">What’s New in Evidence?</span>
           <span className={`pill ${isFoundational ? 'pill-foundational' : 'pill-new'}`}>
-            {isFoundational ? 'Foundational Review' : 'New Evidence'}
+            {isFoundational ? 'Foundational Review' : item.isDynamicWeekly ? 'Weekly Live PubMed' : 'New Evidence'}
           </span>
           <span className="pill pill-neutral">{item.studyDesign}</span>
           {topic && <span className="pill pill-topic">{topic.label}</span>}

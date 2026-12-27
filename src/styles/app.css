@@ -2050,6 +2050,78 @@ a:hover {
   margin: 0;
 }
 
+.masthead-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pipeline-inline-status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.brief-source-pills {
+  display: inline-flex;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: 99px;
+  padding: 2px;
+}
+
+.mini-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  border: none;
+  background: transparent;
+  color: var(--ink-secondary);
+  font-size: 0.73rem;
+  font-weight: 600;
+  padding: 0.2rem 0.52rem;
+  border-radius: 99px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.mini-pill-btn.is-active {
+  background: var(--bg-surface);
+  color: var(--accent);
+  box-shadow: var(--shadow-sm);
+}
+
+.weekly-sync-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  background: var(--accent-soft);
+  border: 1px solid rgba(15, 92, 102, 0.24);
+  border-radius: var(--radius-lg);
+  padding: 0.95rem 1.15rem;
+  margin-bottom: 1rem;
+}
+
+.weekly-sync-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.weekly-sync-meta {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--ink-secondary);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
 .spin {
   animation: spin 0.85s linear infinite;
 }

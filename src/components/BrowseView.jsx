@@ -9,6 +9,7 @@ import { LocalizationCard } from './LocalizationCard';
 import { BedsidePearlCard } from './BedsidePearlCard';
 
 export function BrowseView({
+  evidenceItems = EVIDENCE_ITEMS,
   sessionMode,
   bookmarks,
   onToggleBookmark,
@@ -25,13 +26,18 @@ export function BrowseView({
   const [activeItem, setActiveItem] = useState(null);
 
   const allCards = useMemo(() => {
-    const ev = EVIDENCE_ITEMS.map((item) => ({
+    const ev = evidenceItems.map((item) => ({
       id: item.id,
       kind: 'evidence',
+      isDynamicWeekly: Boolean(item.isDynamicWeekly),
       title: `${item.shortName}: ${item.bedsideQuestion}`,
       subtitle: `${item.citation} • PMID ${item.pmid}`,
       topicId: item.topicId,
-      evidenceType: item.category === 'foundational_review' ? 'Foundational Review' : item.studyDesign,
+      evidenceType: item.isDynamicWeekly
+        ? 'Weekly Live PubMed'
+        : item.category === 'foundational_review'
+        ? 'Foundational Review'
+        : item.studyDesign,
       secondaryType: item.studyDesign,
       searchText: `${item.shortName} ${item.bedsideQuestion} ${item.citation} ${item.pmid} ${item.pico.population}`.toLowerCase(),
       raw: item,
@@ -59,7 +65,7 @@ export function BrowseView({
       raw: item,
     }));
     return [...ev, ...loc, ...prl];
-  }, []);
+  }, [evidenceItems]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -85,7 +91,7 @@ export function BrowseView({
             Browse by Topic &amp; Evidence Type
           </h1>
           <p className="page-subtitle">
-            All 28 fellowship-level teaching cards spanning 11 neurocritical care, neuroanatomy, and general ICU domains.
+            All {allCards.length} fellowship-level teaching cards (including dynamically synced weekly PubMed updates) across 11 neurocritical care, neuroanatomy, and general ICU domains.
           </p>
         </div>
       </header>

@@ -373,4 +373,280 @@ export const LOCALIZATION_CASES = [
         'Arterial Percheron stroke shows sharply demarcated cytotoxic restriction (low ADC) that progresses to tissue necrosis. Deep venous thrombosis produces predominantly vasogenic edema (normal or elevated ADC) with patchy restriction—meaning severe early coma and dramatic bilateral thalamic FLAIR hyperintensity can still recover substantially once venous outflow is restored with anticoagulation; avoid premature withdrawal of life-sustaining therapy.',
     },
   },
+  {
+    id: 'loc-medial-medullary',
+    topicId: 'anatomy',
+    relatedTopicId: 'ischemic_stroke',
+    domain: 'Brainstem & Perforator',
+    diagramId: 'medial_medulla',
+    title: 'Tongue Deviation Opposite to Hemiparesis with Contralateral Proprioception Loss',
+    vignette:
+      'A 66-year-old man (fictional teaching case) with poorly controlled diabetes develops abrupt left arm and leg weakness (2/5, face completely spared) and profound loss of vibration and joint-position sense in his left foot and hand. Pinprick and temperature sensation are completely intact on both face and body. On tongue protrusion, the tongue deviates briskly to the RIGHT. There is no Horner syndrome, no vertigo, no hoarseness, and no limb ataxia.',
+    promptQuestions: {
+      sideOptions: ['Right', 'Left', 'Bilateral', 'Midline'],
+      structureOptions: [
+        'Ventromedial medulla (pyramid + medial lemniscus + CN XII rootlets)',
+        'Dorsolateral medulla (Wallenberg)',
+        'Right internal capsule posterior limb',
+        'Ventral pons (Millard-Gubler)',
+      ],
+      territoryOptions: [
+        'Anterior spinal artery (ASA) / paramedian vertebral branches',
+        'Posterior inferior cerebellar artery (PICA)',
+        'Anterior inferior cerebellar artery (AICA)',
+        'Middle cerebral artery lenticulostriates',
+      ],
+    },
+    answer: {
+      side: 'Right',
+      structure: 'Ventromedial medulla (pyramid + medial lemniscus + CN XII rootlets)',
+      territory: 'Anterior spinal artery (ASA) / paramedian vertebral branches',
+    },
+    closestAlternative: 'Right lateral medullary (Wallenberg) syndrome or right hemispheric capsular lacune',
+    distinguishingFinding:
+      'Ipsilateral lower motor neuron CN XII palsy (tongue deviates TOWARD the lesion, opposite the hemiparesis!) PLUS contralateral dorsal-column (vibration/proprioception) loss WITH completely preserved facial sensation and pain/temperature. A capsular lacune causes contralateral (UMN) tongue deviation on the SAME side as the hemiparesis and typically includes contralateral lower facial droop.',
+    keyTracts: [
+      'Right medullary pyramid (corticospinal tract above decussation) → contralateral (left) face-sparing hemiparesis',
+      'Right medial lemniscus (already crossed at internal arcuate fibers) → contralateral (left) vibration & proprioception loss',
+      'Right intramedullary hypoglossal (CN XII) nerve rootlets → ipsilateral (right) LMN tongue weakness (deviates right)',
+    ],
+    diagramAttribution:
+      'Original Neurocritical Care vector cross-section (CC BY 4.0); medial medullary tracts verified against Gray’s Anatomy & Blumenfeld Neuroanatomy.',
+    teachOnRounds: {
+      fellowQuestion:
+        'Why does bilateral medial medullary infarction create the classic "heart-shaped" DWI sign on axial MRI, and what lethal airway complication must the neuro-ICU anticipate?',
+      attendingAnswer:
+        'Paired paramedian infarcts involving both pyramids, medial lemnisci, and medial tegmentum trace the exact silhouette of a heart on axial DWI. Bilateral hypoglossal and corticobulbar involvement produces severe flaccid quadriplegia, complete anarthria, and catastrophic upper-airway/secretion failure requiring early elective intubation.',
+    },
+  },
+  {
+    id: 'loc-aica-pons',
+    topicId: 'anatomy',
+    relatedTopicId: 'ischemic_stroke',
+    domain: 'Brainstem & Perforator',
+    diagramId: 'lateral_pons_aica',
+    title: 'Sudden Unilateral Deafness, Complete Facial Palsy, and Crossed Pain–Temp Loss',
+    vignette:
+      'A 61-year-old woman (fictional teaching case) with hypertension and vertebral-basilar atherosclerosis presents with abrupt severe vertigo, vomiting, and sudden complete loss of hearing in her left ear. Exam shows complete left facial weakness (unable to wrinkle left forehead or close left eye), absent left corneal reflex, left facial pinprick loss, right arm/leg pinprick loss, left Horner syndrome, and left limb dysmetria. Voice and palatal elevation are completely normal.',
+    promptQuestions: {
+      sideOptions: ['Left', 'Right', 'Bilateral', 'Midline'],
+      structureOptions: [
+        'Dorsolateral caudal pons + inner ear labyrinth (AICA syndrome)',
+        'Dorsolateral medulla (Wallenberg / PICA)',
+        'Cerebellopontine angle vestibular schwannoma',
+        'Left peripheral Bell palsy + labyrinthitis',
+      ],
+      territoryOptions: [
+        'Left anterior inferior cerebellar artery (AICA)',
+        'Left posterior inferior cerebellar artery (PICA)',
+        'Left superior cerebellar artery (SCA)',
+        'Left anterior spinal artery',
+      ],
+    },
+    answer: {
+      side: 'Left',
+      structure: 'Dorsolateral caudal pons + inner ear labyrinth (AICA syndrome)',
+      territory: 'Left anterior inferior cerebellar artery (AICA)',
+    },
+    closestAlternative: 'Left lateral medullary (Wallenberg / PICA) syndrome',
+    distinguishingFinding:
+      'Ipsilateral LMN facial palsy (CN VII nucleus/fascicle) AND acute ipsilateral sensorineural deafness/tinnitus (labyrinthine/internal auditory artery branch of AICA + cochlear nuclei), WITH spared voice/swallowing (nucleus ambiguus sits lower in medulla). Remember: sudden deafness + vertigo + positive head-impulse test can STILL be a central AICA stroke ("HINTS plus" hearing check)!',
+    keyTracts: [
+      'Left internal auditory (labyrinthine) artery & cochlear nuclei → sudden ipsilateral sensorineural deafness & vertigo',
+      'Left facial nucleus / exiting CN VII fascicle → complete ipsilateral LMN facial paralysis (forehead + lower face)',
+      'Left spinal trigeminal tract + spinothalamic tract + MCP → crossed pain/temp loss + ipsilateral ataxia & Horner',
+    ],
+    diagramAttribution:
+      'Original Neurocritical Care vector cross-section (CC BY 4.0); caudal pontine AICA territory verified against Gray’s Anatomy & Osborn’s Brain.',
+    teachOnRounds: {
+      fellowQuestion:
+        'Why can the bedside Head Impulse Test (part of HINTS) falsely look "peripheral" (abnormal catch-up saccade) in an AICA stroke—and how does HINTS-Plus prevent missing it?',
+      attendingAnswer:
+        'Because AICA gives off the internal auditory (labyrinthine) artery supplying the peripheral vestibular labyrinth AND cochlea, an AICA stroke simultaneously infarcts the peripheral vestibular end-organ (producing a "peripheral" catch-up saccade on HIT). Checking for NEW unilateral hearing loss ("HINTS-Plus") flags AICA ischemia immediately.',
+    },
+  },
+  {
+    id: 'loc-alexia-splenium',
+    topicId: 'anatomy',
+    relatedTopicId: 'ischemic_stroke',
+    domain: 'Thalamic & Cortical',
+    diagramId: 'pca_splenium',
+    title: 'Inability to Read Own Handwriting with Right Hemianopia and Normal Speech',
+    vignette:
+      'A 68-year-old right-handed man (fictional teaching case) develops sudden difficulty reading his morning monitor alarms. Exam shows a dense right homonymous hemianopia with macular sparing. Spontaneous speech, auditory comprehension, naming of palpated objects, and repetition are completely fluent and intact. Remarkably, he writes a grammatically perfect sentence on paper—yet 10 seconds later cannot read back a single word he just wrote. Motor strength and sensation are 5/5 and intact.',
+    promptQuestions: {
+      sideOptions: ['Left', 'Right', 'Bilateral', 'Midline'],
+      structureOptions: [
+        'Left visual cortex (calcarine) + splenium of corpus callosum',
+        'Left angular gyrus (inferior parietal lobule)',
+        'Left Broca area (inferior frontal gyrus)',
+        'Bilateral occipital poles (Anton syndrome)',
+      ],
+      territoryOptions: [
+        'Left posterior cerebral artery (PCA)',
+        'Left middle cerebral artery inferior division (M2)',
+        'Left anterior cerebral artery (pericallosal)',
+        'Left anterior choroidal artery',
+      ],
+    },
+    answer: {
+      side: 'Left',
+      structure: 'Left visual cortex (calcarine) + splenium of corpus callosum',
+      territory: 'Left posterior cerebral artery (PCA)',
+    },
+    closestAlternative: 'Left angular gyrus MCA infarct (alexia WITH agraphia / Gerstmann syndrome)',
+    distinguishingFinding:
+      'Preserved spontaneous writing AND writing to dictation (proving the left angular gyrus language/orthographic network is completely intact!) paired with dense right homonymous hemianopia—a classic disconnection syndrome. Visual input reaches only the intact RIGHT occipital cortex but cannot cross the infarcted splenium to reach the intact LEFT angular gyrus.',
+    keyTracts: [
+      'Left primary visual cortex (calcarine) → right homonymous hemianopia (blinding left hemisphere directly)',
+      'Splenium of corpus callosum (supplied by posterior pericallosal branch of PCA) → severs right-to-left visual transfer to left angular gyrus',
+      'Spared left angular gyrus (MCA territory) → writing, speech, and tactile/letter-by-letter comprehension remain intact',
+    ],
+    diagramAttribution:
+      'Original Neurocritical Care axial disconnection schematic (CC BY 4.0); callosal-visual pathways verified against Blumenfeld Neuroanatomy.',
+    teachOnRounds: {
+      fellowQuestion:
+        'Why is alexia without agraphia frequently missed during a standard NIHSS exam in the emergency department or ICU?',
+      attendingAnswer:
+        'The standard NIHSS language card tests picture naming, repetition, and reading aloud ONLY briefly—if a patient compensates via letter-by-letter guessing or if an examiner focuses only on speech fluency and motor power (NIHSS 2–3), a disabling dominant PCA + splenial infarct can be undervalued for thrombolysis.',
+    },
+  },
+  {
+    id: 'loc-heubner',
+    topicId: 'anatomy',
+    relatedTopicId: 'sah',
+    domain: 'Thalamic & Cortical',
+    diagramId: 'heubner_caudate',
+    title: 'Post-ACom Clipping Abulia and Face–Arm Weakness Sparing the Leg',
+    vignette:
+      'A 53-year-old right-handed woman (fictional teaching case) awakens after surgical clipping of a ruptured anterior communicating artery (ACom) aneurysm with new marked abulia (slow delayed whisper-like answers, intact repetition, poor initiation) and right lower facial droop with 3/5 right proximal arm weakness, while right leg strength is 5/5. Sensation and visual fields are intact.',
+    promptQuestions: {
+      sideOptions: ['Left', 'Right', 'Bilateral', 'Midline'],
+      structureOptions: [
+        'Head of caudate + anterior limb / genu of internal capsule',
+        'Left medial frontal paracentral lobule (distal A2/A3)',
+        'Left MCA superior division operculum',
+        'Left posterior limb of internal capsule',
+      ],
+      territoryOptions: [
+        'Left recurrent artery of Heubner (medial striate, A1/A2 junction)',
+        'Left callosomarginal artery (distal ACA)',
+        'Left lateral lenticulostriate arteries (MCA)',
+        'Left anterior choroidal artery',
+      ],
+    },
+    answer: {
+      side: 'Left',
+      structure: 'Head of caudate + anterior limb / genu of internal capsule',
+      territory: 'Left recurrent artery of Heubner (medial striate, A1/A2 junction)',
+    },
+    closestAlternative: 'Distal left ACA (A2/A3) stroke or left MCA cortical stroke',
+    distinguishingFinding:
+      'Paradoxical ACA-territory stroke causing contralateral FACE and ARM weakness WITH SPARED LEG (reverse of classic distal ACA leg weakness!) plus caudate-frontal abulia/transcortical motor aphasia—occurring right after ACom aneurysm clipping/coiling because the recurrent artery of Heubner arises near the A1–A2/ACom junction and courses back laterally to supply the caudate head and anterior limb/genu of the internal capsule.',
+    keyTracts: [
+      'Head of left caudate & frontostriatal loops → abulia, apathy, transcortical motor aphasia (preserved repetition)',
+      'Anterior limb & genu of internal capsule (corticobulbar + anterior corticospinal fibers) → contralateral face and proximal arm weakness sparing the leg',
+      'Vulnerability at A1–A2/ACom junction → classic iatrogenic/vasospasm pitfall after ACom aneurysm clipping or coiling',
+    ],
+    diagramAttribution:
+      'Original Neurocritical Care axial striatocapsular schematic (CC BY 4.0); Heubner perforator territory verified against Osborn’s Brain & Rhoton Cranial Anatomy.',
+    teachOnRounds: {
+      fellowQuestion:
+        'Why does an ACom-region perforator (Recurrent Artery of Heubner) produce face-and-arm weakness instead of the leg weakness everyone memorizes for the ACA?',
+      attendingAnswer:
+        'Distal cortical ACA branches supply the medial paracentral lobule (leg), whereas the Recurrent Artery of Heubner is a deep basal perforator from the A1–A2 junction supplying the caudate head, anterior putamen, and anterior limb/genu of the internal capsule (where corticobulbar face and rostral upper-extremity fibers travel).',
+    },
+  },
+  {
+    id: 'loc-sss-thrombosis',
+    topicId: 'anatomy',
+    relatedTopicId: 'ich',
+    domain: 'Venous Drainage',
+    diagramId: 'sss_parasagittal',
+    title: 'Alternating Leg Weakness, Focal Motor Seizures, and Bilateral Parasagittal Hemorrhages',
+    vignette:
+      'A 41-year-old man (fictional teaching case) with ulcerative colitis flare presents after two focal motor seizures starting in his right foot that generalized, followed by progressive severe headache and papilledema. Exam reveals bilateral lower-extremity weakness (left leg 2/5, right leg 3/5) with brisk reflexes and extensor plantars; arms are 4+/5. CT with contrast reveals a triangular filling defect in the posterior midline sinus and bilateral high-convexity parasagittal subcortical hemorrhagic edema.',
+    promptQuestions: {
+      sideOptions: ['Bilateral', 'Left', 'Right', 'Midline'],
+      structureOptions: [
+        'Bilateral high-convexity parasagittal frontoparietal cortex (venous infarcts)',
+        'Thoracic spinal cord anterior horn / ASA',
+        'Left ACA pericallosal artery alone',
+        'Bilateral cerebellar hemispheres',
+      ],
+      territoryOptions: [
+        'Superior sagittal sinus (SSS) & cortical bridging veins',
+        'Bilateral posterior cerebral arteries',
+        'Vein of Labbé / transverse sinus',
+        'Internal cerebral veins / straight sinus',
+      ],
+    },
+    answer: {
+      side: 'Bilateral',
+      structure: 'Bilateral high-convexity parasagittal frontoparietal cortex (venous infarcts)',
+      territory: 'Superior sagittal sinus (SSS) & cortical bridging veins',
+    },
+    closestAlternative: 'Acute thoracic spinal cord myelopathy or bilateral ACA arterial watershed stroke',
+    distinguishingFinding:
+      'Bilateral/alternating lower-extremity weakness ("cerebral paraparesis" from bilateral paracentral lobule venous congestion) WITH cortical focal motor seizures, papilledema, and the classic "empty delta" sign in the superior sagittal sinus—completely excluding a spinal cord lesion and mandating immediate anticoagulation despite parasagittal hemorrhage.',
+    keyTracts: [
+      'Superior sagittal sinus + cortical bridging veins → bilateral parasagittal venous hypertension and subcortical flame hemorrhages',
+      'Bilateral paracentral lobules (leg motor homunculus) → asymmetric/alternating paraparesis mimicking myelopathy',
+      'Impaired arachnoid granulation CSF resorption → severe intracranial hypertension and papilledema',
+    ],
+    diagramAttribution:
+      'Original Neurocritical Care coronal venous schematic (CC BY 4.0); superior sagittal sinus & parasagittal drainage verified against Gray’s Anatomy & Osborn’s Brain.',
+    teachOnRounds: {
+      fellowQuestion:
+        'Why do cortical venous hemorrhages from superior sagittal sinus thrombosis sit high in the parasagittal subcortical white matter ("cashew-nut" or juxtacortical sign) rather than the deep basal ganglia?',
+      attendingAnswer:
+        'Superior cortical bridging veins drain the high-convexity frontoparietal cortex into the superior sagittal sinus; thrombosis backs pressure into subcortical U-fiber venules right beneath the parasagittal cortex, causing juxtacortical flame hemorrhages and frequent focal seizures—never withhold anticoagulation for these venous hemorrhages.',
+    },
+  },
+  {
+    id: 'loc-azygos-aca',
+    topicId: 'anatomy',
+    relatedTopicId: 'ischemic_stroke',
+    domain: 'Cerebrovascular Variants',
+    diagramId: 'azygos_aca',
+    title: 'Akinetic Mutism and Bilateral Leg Paralysis from a Single Distal ACA Occlusion',
+    vignette:
+      'A 57-year-old man (fictional teaching case) develops abrupt severe apathy/akinetic mutism (eyes open, tracks examiner, virtually zero spontaneous speech or movement), urinary incontinence, bilateral grasp reflexes, and dense bilateral lower-extremity paralysis (1/5 bilaterally) with preserved face and arm strength (5/5). Axial DWI shows symmetric acute infarction of BOTH medial frontal lobes and anterior cingulate gyri. CTA reveals a single unpaired midline A2 trunk arising from the ACom complex and bifurcating distally.',
+    promptQuestions: {
+      sideOptions: ['Bilateral', 'Left', 'Right', 'Midline'],
+      structureOptions: [
+        'Bilateral medial frontal lobes, cingulate gyri & paracentral lobules',
+        'Bilateral paramedian thalami (Percheron)',
+        'Bilateral MCA borderzone watershed',
+        'Anterior spinal cord (T4 level)',
+      ],
+      territoryOptions: [
+        'Azygos anterior cerebral artery (unpaired single A2 variant)',
+        'Superior sagittal sinus thrombosis',
+        'Artery of Percheron (P1 variant)',
+        'Persistent primitive trigeminal artery',
+      ],
+    },
+    answer: {
+      side: 'Bilateral',
+      structure: 'Bilateral medial frontal lobes, cingulate gyri & paracentral lobules',
+      territory: 'Azygos anterior cerebral artery (unpaired single A2 variant)',
+    },
+    closestAlternative: 'Superior sagittal sinus thrombosis or cardioembolic simultaneous bilateral ACA strokes',
+    distinguishingFinding:
+      'Hyperacute symmetric arterial infarction confined strictly to BOTH medial frontal / anterior cingulate / paracentral ACA territories from ONE clot occluding an unpaired azygos A2 artery (rare congenital variant, ~0.3–2% of population, strongly associated with distal pericallosal/ACom aneurysms). Patent superior sagittal sinus and pure arterial ADC restriction separate it from SSS thrombosis.',
+    keyTracts: [
+      'Bilateral anterior cingulate & supplementary motor cortex → profound akinetic mutism (awake without motor/verbal drive)',
+      'Bilateral paracentral lobules → acute cerebral paraplegia + urinary incontinence + bilateral frontal release (grasp) signs',
+      'Single unpaired A2 stem (azygos ACA) → zero ACom collateral rescue for either medial hemisphere once occluded distally',
+    ],
+    diagramAttribution:
+      'Original Neurocritical Care Circle of Willis variant schematic (CC BY 4.0); azygos ACA anatomy verified against Osborn’s Diagnostic Cerebral Angiography.',
+    teachOnRounds: {
+      fellowQuestion:
+        'If you see an azygos ACA on CTA in an aSAH patient, what specific aneurysm location and surgical clipping hazard should immediately come to mind?',
+      attendingAnswer:
+        'Azygos ACA carries a markedly elevated incidence of saccular aneurysms at its distal pericallosal–callosomarginal bifurcation (due to doubled hemodynamic shear stress). Clipping or vasospasm compromising that single A2 trunk infarcts BOTH medial frontal lobes simultaneously, causing permanent akinetic mutism and paraplegia.',
+    },
+  },
 ];

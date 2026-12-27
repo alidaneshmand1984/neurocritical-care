@@ -80,5 +80,36 @@ export function PearlVisual({ visualType, revealed }) {
     );
   }
 
+  if (visualType === 'tcd_lindegaard') {
+    return (
+      <figure className="pearl-visual-card">
+        <svg viewBox="0 0 440 132" className="pearl-svg" role="img" aria-label="Lindegaard ratio scale distinguishing hyperemia from vasospasm">
+          <text x="220" y="18" textAnchor="middle" fontSize="10" fontWeight="700" fill="var(--ink-primary)">
+            Lindegaard Ratio = Intracranial MCA MFV ÷ Extracranial ICA MFV
+          </text>
+          {/* Scale bar */}
+          <rect x="28" y="42" width="128" height="26" rx="5" fill="var(--success-soft)" stroke="var(--success-border)" />
+          <text x="92" y="59" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="var(--success)">LR &lt; 3.0 • Hyperemia</text>
+
+          <rect x="164" y="42" width="126" height="26" rx="5" fill="var(--warn-soft)" stroke="var(--warn-border)" />
+          <text x="227" y="59" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="var(--warn)">LR 3–6 • Mild/Mod</text>
+
+          <rect x="298" y="42" width="114" height="26" rx="5" fill="var(--danger-soft)" stroke="var(--danger-border)" />
+          <text x="355" y="59" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="var(--danger)">LR &gt; 6 • Severe</text>
+
+          {/* Current patient marker at 2.3 */}
+          <line x1="126" y1="68" x2="126" y2="92" stroke="var(--accent)" strokeWidth="2.2" />
+          <circle cx="126" cy="92" r="4.5" fill="var(--accent)" />
+          <text x="126" y="110" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="var(--accent)">
+            This Patient: 165 ÷ 72 = 2.3
+          </text>
+          <text x="312" y="106" textAnchor="middle" fontSize="8.8" fill="var(--ink-muted)">
+            {revealed ? 'Hyperemic flow (fever + pressors), not focal spasm' : 'Correlate LR before escalating therapy'}
+          </text>
+        </svg>
+      </figure>
+    );
+  }
+
   return null;
 }

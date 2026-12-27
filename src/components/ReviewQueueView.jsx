@@ -9,6 +9,7 @@ import { BedsidePearlCard } from './BedsidePearlCard';
 import { EvidenceCard } from './EvidenceCard';
 
 export function ReviewQueueView({
+  evidenceItems = EVIDENCE_ITEMS,
   sessionMode,
   spacedRepetition,
   topicMastery,
@@ -24,11 +25,11 @@ export function ReviewQueueView({
 
   const cardIndex = useMemo(() => {
     const map = new Map();
-    EVIDENCE_ITEMS.forEach((c) => map.set(c.id, { kind: 'evidence', raw: c, title: `${c.shortName}: ${c.bedsideQuestion}` }));
+    evidenceItems.forEach((c) => map.set(c.id, { kind: 'evidence', raw: c, title: `${c.shortName}: ${c.bedsideQuestion}` }));
     LOCALIZATION_CASES.forEach((c) => map.set(c.id, { kind: 'localization', raw: c, title: c.title }));
     BEDSIDE_PEARLS.forEach((c) => map.set(c.id, { kind: 'pearl', raw: c, title: c.title }));
     return map;
-  }, []);
+  }, [evidenceItems]);
 
   const now = Date.now();
 

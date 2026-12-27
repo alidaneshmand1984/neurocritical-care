@@ -16,6 +16,7 @@ export const TOPIC_MAP = Object.fromEntries(TOPICS.map((t) => [t.id, t]));
 
 export const EVIDENCE_TYPES = [
   { id: 'all', label: 'All Evidence & Cards' },
+  { id: 'Weekly Live PubMed', label: 'Weekly Live PubMed' },
   { id: 'Randomized Trial', label: 'Randomized Trials' },
   { id: 'Practice Guideline', label: 'Practice Guidelines' },
   { id: 'Foundational Review', label: 'Foundational Reviews' },

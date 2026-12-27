@@ -33,6 +33,8 @@ function formatTimestamp(iso) {
 export function PubMedLivePanel({
   pubmedState,
   lastSuccessfulSearch,
+  weeklySyncMeta,
+  onRunWeeklySync,
   onRunSearch,
   onSimulateFailure,
   onSimulateEmpty,
@@ -72,10 +74,41 @@ export function PubMedLivePanel({
             Live PubMed Evidence Pipeline
           </h1>
           <p className="page-subtitle">
-            Queries NCBI PubMed E-utilities directly, prioritizing practice guidelines, randomized trials, and systematic reviews ranked by study design, journal clinical impact, relevance, and recency.
+            Queries NCBI PubMed E-utilities automatically every week (and on demand), converting qualifying guidelines, randomized trials, and systematic reviews into verified abstract-grounded cards merged into Today’s Brief and Browse.
           </p>
         </div>
       </header>
+
+      {/* Weekly Automated Evidence Cadence Banner */}
+      {weeklySyncMeta && (
+        <div className="weekly-sync-card" data-testid="weekly-sync-panel">
+          <div className="weekly-sync-info">
+            <div className="card-kicker-group">
+              <span className="pill pill-new">Weekly Auto-Check Active</span>
+              <span className="pill pill-familiar mono">
+                +{weeklySyncMeta.dynamicCount} weekly papers merged
+              </span>
+            </div>
+            <p className="weekly-sync-meta">
+              Last weekly sync:{' '}
+              <strong className="mono">{formatTimestamp(weeklySyncMeta.lastCheckedIso)}</strong>
+              <span className="meta-dot">•</span>
+              Next scheduled check:{' '}
+              <strong className="mono">{formatTimestamp(weeklySyncMeta.nextCheckIso)}</strong>
+            </p>
+          </div>
+          <button
+            type="button"
+            className="btn-primary btn-sm"
+            onClick={onRunWeeklySync}
+            disabled={weeklySyncMeta.syncing}
+            data-testid="weekly-sync-now-btn"
+          >
+            <RefreshCw size={14} className={weeklySyncMeta.syncing ? 'spin' : ''} />
+            <span>{weeklySyncMeta.syncing ? 'Scanning Weekly PubMed…' : 'Check Weekly Evidence Now'}</span>
+          </button>
+        </div>
+      )}
 
       {/* Pipeline Status & Integration Transparency Card */}
       <div className="pipeline-status-card">

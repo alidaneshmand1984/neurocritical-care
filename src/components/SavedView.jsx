@@ -9,6 +9,7 @@ import { LocalizationCard } from './LocalizationCard';
 import { BedsidePearlCard } from './BedsidePearlCard';
 
 export function SavedView({
+  evidenceItems = EVIDENCE_ITEMS,
   sessionMode,
   bookmarks,
   onToggleBookmark,
@@ -23,7 +24,7 @@ export function SavedView({
 
   const cardLookup = useMemo(() => {
     const map = new Map();
-    EVIDENCE_ITEMS.forEach((c) =>
+    evidenceItems.forEach((c) =>
       map.set(c.id, {
         kind: 'evidence',
         raw: c,
@@ -48,7 +49,7 @@ export function SavedView({
       })
     );
     return map;
-  }, []);
+  }, [evidenceItems]);
 
   const savedCards = bookmarks.map((id) => ({ id, ...cardLookup.get(id) })).filter((c) => c.raw);
   const openCard = openId ? cardLookup.get(openId) : null;

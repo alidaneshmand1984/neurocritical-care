@@ -15,6 +15,12 @@ export function AnatomyDiagram({ diagramId, revealed, attribution }) {
         {diagramId === 'midbrain_claude' && <MidbrainClaudeSvg revealed={revealed} />}
         {diagramId === 'anterior_choroidal' && <AnteriorChoroidalSvg revealed={revealed} />}
         {diagramId === 'deep_venous_system' && <DeepVenousSvg revealed={revealed} />}
+        {diagramId === 'medial_medulla' && <MedialMedullaSvg revealed={revealed} />}
+        {diagramId === 'lateral_pons_aica' && <LateralPonsAicaSvg revealed={revealed} />}
+        {diagramId === 'pca_splenium' && <PcaSpleniumSvg revealed={revealed} />}
+        {diagramId === 'heubner_caudate' && <HeubnerCaudateSvg revealed={revealed} />}
+        {diagramId === 'sss_parasagittal' && <SssParasagittalSvg revealed={revealed} />}
+        {diagramId === 'azygos_aca' && <AzygosAcaSvg revealed={revealed} />}
       </div>
       <figcaption className="anatomy-caption">
         <span className="anatomy-caption-status">
@@ -408,3 +414,277 @@ function DeepVenousSvg({ revealed }) {
     </svg>
   );
 }
+
+/* 9. Axial Rostral Medulla — Right Medial Medullary (Dejerine / ASA) */
+function MedialMedullaSvg({ revealed }) {
+  return (
+    <svg viewBox="0 0 480 268" className="anatomy-svg" role="img" aria-label="Axial cross-section of medulla highlighting right medial medullary syndrome">
+      <OrientationBar />
+      <g transform="translate(30, 4)">
+        <path
+          d="M150 48 C178 36, 242 36, 270 48 C312 66, 332 104, 326 144 C320 184, 286 210, 246 202 L210 182 L174 202 C134 210, 100 184, 94 144 C88 104, 108 66, 150 48 Z"
+          fill="var(--diag-tissue)"
+          stroke="var(--diag-stroke)"
+          strokeWidth="2"
+        />
+        <ellipse cx="188" cy="68" rx="18" ry="12" fill="var(--diag-tract)" stroke="var(--diag-stroke)" strokeWidth="1.2" />
+        <ellipse cx="232" cy="68" rx="18" ry="12" fill="var(--diag-tract)" stroke="var(--diag-stroke)" strokeWidth="1.2" />
+        <rect x="197" y="88" width="9" height="46" rx="4" fill="var(--diag-tract)" stroke="var(--diag-stroke)" strokeWidth="1" />
+        <rect x="214" y="88" width="9" height="46" rx="4" fill="var(--diag-tract)" stroke="var(--diag-stroke)" strokeWidth="1" />
+        <path d="M138 92 C152 84, 168 96, 158 112 C148 122, 134 114, 138 92 Z" fill="var(--diag-nucleus)" stroke="var(--diag-stroke)" strokeWidth="1.2" />
+        <path d="M282 92 C268 84, 252 96, 262 112 C272 122, 286 114, 282 92 Z" fill="var(--diag-nucleus)" stroke="var(--diag-stroke)" strokeWidth="1.2" />
+        <text x="210" y="220" textAnchor="middle" fontSize="9.5" fill="var(--ink-muted)">4th Ventricle</text>
+        <text x="282" y="154" fontSize="8.8" fill="var(--ink-muted)">Lateral Medulla (Spared)</text>
+
+        {revealed && (
+          <g className="diag-reveal">
+            {/* Right paramedian pyramid + ML + CN XII rootlets (viewer left of midline) */}
+            <path
+              d="M170 50 L209 50 L209 156 L184 150 L170 112 Z"
+              fill="var(--diag-lesion-fill)"
+              stroke="var(--diag-lesion)"
+              strokeWidth="2.2"
+              strokeDasharray="4 2"
+            />
+            <line x1="176" y1="68" x2="78" y2="66" stroke="var(--diag-lesion)" strokeWidth="1.2" />
+            <text x="-20" y="64" fontSize="9.5" fontWeight="600" fill="var(--diag-lesion)">R Pyramid (CST)</text>
+            <text x="-20" y="76" fontSize="8.6" fill="var(--diag-lesion)">→ L Hemiparesis</text>
+
+            <line x1="196" y1="112" x2="78" y2="122" stroke="var(--diag-lesion)" strokeWidth="1.2" />
+            <text x="-20" y="122" fontSize="9.5" fontWeight="600" fill="var(--diag-lesion)">R Medial Lemniscus</text>
+            <text x="-20" y="134" fontSize="8.6" fill="var(--diag-lesion)">→ L Vib/Prop Loss</text>
+
+            <line x1="186" y1="146" x2="78" y2="180" stroke="var(--diag-lesion)" strokeWidth="1.2" />
+            <text x="-20" y="182" fontSize="9.5" fontWeight="600" fill="var(--diag-lesion)">R CN XII Rootlets</text>
+            <text x="-20" y="194" fontSize="8.6" fill="var(--diag-lesion)">→ Tongue Deviates R</text>
+
+            <rect x="300" y="48" width="140" height="24" rx="5" fill="var(--diag-territory-bg)" stroke="var(--accent)" strokeWidth="1.2" />
+            <text x="370" y="63" textAnchor="middle" fontSize="9.2" fontWeight="600" fill="var(--accent)">Anterior Spinal Artery</text>
+          </g>
+        )}
+      </g>
+    </svg>
+  );
+}
+
+/* 10. Axial Caudal Pons — Left Lateral Pontine (AICA) Syndrome */
+function LateralPonsAicaSvg({ revealed }) {
+  return (
+    <svg viewBox="0 0 480 268" className="anatomy-svg" role="img" aria-label="Axial cross-section of caudal pons showing left AICA territory">
+      <OrientationBar />
+      <g transform="translate(30, 4)">
+        <path
+          d="M116 74 C144 40, 276 40, 304 74 C334 108, 330 162, 294 188 C264 206, 240 202, 210 184 C180 202, 156 206, 126 188 C90 162, 86 108, 116 74 Z"
+          fill="var(--diag-tissue)"
+          stroke="var(--diag-stroke)"
+          strokeWidth="2"
+        />
+        <path d="M104 128 Q210 116 316 128" fill="none" stroke="var(--diag-stroke)" strokeWidth="1.2" strokeDasharray="3 3" />
+        <text x="210" y="86" textAnchor="middle" fontSize="9.5" fill="var(--ink-muted)">Basis Pontis</text>
+        <text x="210" y="220" textAnchor="middle" fontSize="9.5" fill="var(--ink-muted)">4th Ventricle</text>
+        <circle cx="152" cy="156" r="10" fill="var(--diag-nucleus)" stroke="var(--diag-stroke)" strokeWidth="1.1" />
+        <circle cx="268" cy="156" r="10" fill="var(--diag-nucleus)" stroke="var(--diag-stroke)" strokeWidth="1.1" />
+
+        {revealed && (
+          <g className="diag-reveal">
+            {/* Left dorsolateral caudal pons (viewer right) */}
+            <path
+              d="M254 120 C286 116, 316 130, 318 160 C314 184, 286 196, 256 186 C244 170, 244 138, 254 120 Z"
+              fill="var(--diag-lesion-fill)"
+              stroke="var(--diag-lesion)"
+              strokeWidth="2.2"
+              strokeDasharray="4 2"
+            />
+            <line x1="290" y1="138" x2="342" y2="106" stroke="var(--diag-lesion)" strokeWidth="1.2" />
+            <text x="346" y="102" fontSize="9.5" fontWeight="600" fill="var(--diag-lesion)">L CN VII Nuc/Fasc.</text>
+            <text x="346" y="114" fontSize="8.6" fill="var(--diag-lesion)">→ L Complete Facial</text>
+
+            <line x1="306" y1="158" x2="342" y2="154" stroke="var(--diag-lesion)" strokeWidth="1.2" />
+            <text x="346" y="152" fontSize="9.5" fontWeight="600" fill="var(--diag-lesion)">L CN VIII + Labyrinth</text>
+            <text x="346" y="164" fontSize="8.6" fill="var(--diag-lesion)">→ Sudden L Deafness</text>
+
+            <line x1="282" y1="180" x2="342" y2="202" stroke="var(--diag-lesion)" strokeWidth="1.2" />
+            <text x="346" y="200" fontSize="9.5" fontWeight="600" fill="var(--diag-lesion)">Spinal V + STT + MCP</text>
+
+            <rect x="-18" y="48" width="128" height="24" rx="5" fill="var(--diag-territory-bg)" stroke="var(--accent)" strokeWidth="1.2" />
+            <text x="46" y="63" textAnchor="middle" fontSize="9.2" fontWeight="600" fill="var(--accent)">Left AICA Territory</text>
+          </g>
+        )}
+      </g>
+    </svg>
+  );
+}
+
+/* 11. Axial Occipital + Splenium Disconnection — Alexia Without Agraphia */
+function PcaSpleniumSvg({ revealed }) {
+  return (
+    <svg viewBox="0 0 480 268" className="anatomy-svg" role="img" aria-label="Axial brain schematic of left PCA and splenium disconnection">
+      <OrientationBar />
+      <g transform="translate(30, 4)">
+        <ellipse cx="210" cy="128" rx="134" ry="96" fill="var(--diag-tissue)" stroke="var(--diag-stroke)" strokeWidth="2" />
+        <line x1="210" y1="34" x2="210" y2="222" stroke="var(--diag-stroke)" strokeWidth="1" strokeDasharray="3 3" />
+        {/* Splenium of corpus callosum */}
+        <path d="M174 148 Q210 132 246 148 Q210 162 174 148 Z" fill="var(--diag-tract)" stroke="var(--diag-stroke)" strokeWidth="1.4" />
+        {/* Intact Left Angular Gyrus */}
+        <circle cx="294" cy="144" r="16" fill="var(--diag-nucleus)" stroke="var(--accent)" strokeWidth="1.4" />
+        <text x="294" y="147" textAnchor="middle" fontSize="8" fontWeight="600" fill="var(--accent)">Ang. Gyrus</text>
+        <text x="150" y="192" textAnchor="middle" fontSize="8.8" fill="var(--ink-muted)">R Visual Cortex (Intact)</text>
+
+        {revealed && (
+          <g className="diag-reveal">
+            {/* Left calcarine + splenium infarct (viewer right posterior) */}
+            <path
+              d="M210 138 C236 138, 266 164, 274 202 C252 218, 224 222, 210 220 Z"
+              fill="var(--diag-lesion-fill)"
+              stroke="var(--diag-lesion)"
+              strokeWidth="2.2"
+              strokeDasharray="4 2"
+            />
+            {/* Blocked callosal fiber */}
+            <path d="M158 180 Q186 150 212 148" fill="none" stroke="var(--accent)" strokeWidth="2" strokeDasharray="3 2" />
+            <text x="212" y="151" textAnchor="middle" fontSize="13" fontWeight="800" fill="var(--diag-lesion)">×</text>
+
+            <line x1="252" y1="186" x2="344" y2="196" stroke="var(--diag-lesion)" strokeWidth="1.2" />
+            <text x="348" y="194" fontSize="9.4" fontWeight="600" fill="var(--diag-lesion)">L Visual Cortex +</text>
+            <text x="348" y="206" fontSize="9" fill="var(--diag-lesion)">Splenium (L PCA)</text>
+
+            <text x="-18" y="88" fontSize="9.2" fontWeight="600" fill="var(--accent)">Intact L Angular Gyrus</text>
+            <text x="-18" y="100" fontSize="8.5" fill="var(--ink-muted)">→ Writing preserved</text>
+          </g>
+        )}
+      </g>
+    </svg>
+  );
+}
+
+/* 12. Axial Striatocapsular — Left Recurrent Artery of Heubner */
+function HeubnerCaudateSvg({ revealed }) {
+  return (
+    <svg viewBox="0 0 480 268" className="anatomy-svg" role="img" aria-label="Axial schematic of caudate head and anterior internal capsule">
+      <OrientationBar />
+      <g transform="translate(30, 4)">
+        <ellipse cx="210" cy="128" rx="134" ry="96" fill="var(--diag-tissue)" stroke="var(--diag-stroke)" strokeWidth="2" />
+        <line x1="210" y1="34" x2="210" y2="222" stroke="var(--diag-stroke)" strokeWidth="1" strokeDasharray="3 3" />
+        {/* Caudate heads & lentiform nuclei */}
+        <ellipse cx="186" cy="84" rx="13" ry="20" fill="var(--diag-nucleus)" stroke="var(--diag-stroke)" strokeWidth="1.2" />
+        <ellipse cx="234" cy="84" rx="13" ry="20" fill="var(--diag-nucleus)" stroke="var(--diag-stroke)" strokeWidth="1.2" />
+        <polygon points="164,106 134,128 164,150" fill="var(--diag-nucleus)" stroke="var(--diag-stroke)" strokeWidth="1.2" />
+        <polygon points="256,106 286,128 256,150" fill="var(--diag-nucleus)" stroke="var(--diag-stroke)" strokeWidth="1.2" />
+        <text x="148" y="86" fontSize="8.6" fill="var(--ink-muted)">R Caudate</text>
+        <text x="150" y="176" fontSize="8.6" fill="var(--ink-muted)">PLIC (Spared)</text>
+
+        {revealed && (
+          <g className="diag-reveal">
+            {/* Left caudate head + anterior limb/genu of internal capsule (viewer right) */}
+            <path
+              d="M222 66 C244 64, 256 84, 260 112 L242 122 L222 104 Z"
+              fill="var(--diag-lesion-fill)"
+              stroke="var(--diag-lesion)"
+              strokeWidth="2.2"
+              strokeDasharray="4 2"
+            />
+            <line x1="252" y1="88" x2="346" y2="80" stroke="var(--diag-lesion)" strokeWidth="1.2" />
+            <text x="350" y="78" fontSize="9.4" fontWeight="600" fill="var(--diag-lesion)">L Caudate Head +</text>
+            <text x="350" y="90" fontSize="9" fill="var(--diag-lesion)">ALIC / Genu</text>
+            <text x="350" y="102" fontSize="8.5" fill="var(--ink-muted)">→ Abulia + Face/Arm</text>
+
+            <rect x="296" y="182" width="144" height="24" rx="5" fill="var(--diag-territory-bg)" stroke="var(--accent)" strokeWidth="1.2" />
+            <text x="368" y="197" textAnchor="middle" fontSize="9" fontWeight="600" fill="var(--accent)">Recurrent Art. of Heubner</text>
+          </g>
+        )}
+      </g>
+    </svg>
+  );
+}
+
+/* 13. Coronal High Convexity — Superior Sagittal Sinus Thrombosis */
+function SssParasagittalSvg({ revealed }) {
+  return (
+    <svg viewBox="0 0 480 268" className="anatomy-svg" role="img" aria-label="Coronal schematic of superior sagittal sinus and parasagittal hemispheres">
+      <OrientationBar top="SUPERIOR (VERTEX)" bottom="INFERIOR (BASE)" left="R" right="L" />
+      <g transform="translate(30, 4)">
+        {/* Coronal cerebral hemispheres */}
+        <path
+          d="M206 54 C146 48, 96 86, 98 144 C100 186, 134 206, 180 198 L206 168 Z"
+          fill="var(--diag-tissue)"
+          stroke="var(--diag-stroke)"
+          strokeWidth="1.8"
+        />
+        <path
+          d="M214 54 C274 48, 324 86, 322 144 C320 186, 286 206, 240 198 L214 168 Z"
+          fill="var(--diag-tissue)"
+          stroke="var(--diag-stroke)"
+          strokeWidth="1.8"
+        />
+        {/* Superior Sagittal Sinus triangle at vertex */}
+        <polygon
+          points="210,36 196,58 224,58"
+          fill={revealed ? 'var(--diag-lesion)' : 'var(--diag-vein)'}
+          stroke="var(--diag-stroke)"
+          strokeWidth="1.5"
+        />
+        <text x="210" y="218" textAnchor="middle" fontSize="9" fill="var(--ink-muted)">Coronal Paracentral Section</text>
+
+        {revealed && (
+          <g className="diag-reveal">
+            {/* Bilateral high-convexity parasagittal flame hemorrhages */}
+            <ellipse cx="176" cy="84" rx="22" ry="16" fill="var(--diag-lesion-fill)" stroke="var(--diag-lesion)" strokeWidth="2.2" strokeDasharray="4 2" />
+            <ellipse cx="244" cy="84" rx="22" ry="16" fill="var(--diag-lesion-fill)" stroke="var(--diag-lesion)" strokeWidth="2.2" strokeDasharray="4 2" />
+
+            <line x1="224" y1="48" x2="328" y2="48" stroke="var(--diag-lesion)" strokeWidth="1.2" />
+            <text x="332" y="46" fontSize="9.4" fontWeight="600" fill="var(--diag-lesion)">Thrombosed SSS</text>
+            <text x="332" y="58" fontSize="8.6" fill="var(--diag-lesion)">(Empty Delta Sign)</text>
+
+            <line x1="158" y1="84" x2="76" y2="76" stroke="var(--diag-lesion)" strokeWidth="1.2" />
+            <text x="-20" y="74" fontSize="9.4" fontWeight="600" fill="var(--diag-lesion)">Bilateral Parasagittal</text>
+            <text x="-20" y="86" fontSize="8.6" fill="var(--diag-lesion)">Venous Hemorrhage</text>
+            <text x="-20" y="98" fontSize="8.4" fill="var(--ink-muted)">(Leg Motor Cortex)</text>
+          </g>
+        )}
+      </g>
+    </svg>
+  );
+}
+
+/* 14. Anterior Circle of Willis — Azygos ACA (Single Unpaired A2) */
+function AzygosAcaSvg({ revealed }) {
+  return (
+    <svg viewBox="0 0 480 268" className="anatomy-svg" role="img" aria-label="Circle of Willis schematic showing single unpaired azygos A2 anterior cerebral artery">
+      <OrientationBar top="MEDIAL FRONTAL LOBES" bottom="ICAs / A1 SEGMENTS" left="R" right="L" />
+      <g transform="translate(30, 4)">
+        {/* Medial frontal lobes */}
+        <ellipse cx="164" cy="86" rx="40" ry="44" fill="var(--diag-tissue)" stroke="var(--diag-stroke)" strokeWidth="1.6" />
+        <ellipse cx="256" cy="86" rx="40" ry="44" fill="var(--diag-tissue)" stroke="var(--diag-stroke)" strokeWidth="1.6" />
+        {/* ICAs + A1 segments */}
+        <circle cx="154" cy="202" r="7" fill="var(--diag-vessel)" />
+        <circle cx="266" cy="202" r="7" fill="var(--diag-vessel)" />
+        <path d="M154 202 L210 166 L266 202" fill="none" stroke="var(--diag-vessel)" strokeWidth="3.2" />
+        <path d="M154 202 L98 192" stroke="var(--diag-vessel)" strokeWidth="3.2" />
+        <path d="M266 202 L322 192" stroke="var(--diag-vessel)" strokeWidth="3.2" />
+        {/* Single unpaired Azygos A2 trunk bifurcating distally */}
+        <path d="M210 166 V108" stroke={revealed ? 'var(--diag-lesion)' : 'var(--diag-vessel)'} strokeWidth="4.4" />
+        <path d="M210 108 L184 74" stroke={revealed ? 'var(--diag-lesion)' : 'var(--diag-vessel)'} strokeWidth="3" />
+        <path d="M210 108 L236 74" stroke={revealed ? 'var(--diag-lesion)' : 'var(--diag-vessel)'} strokeWidth="3" />
+
+        <text x="150" y="222" textAnchor="middle" fontSize="9" fill="var(--ink-muted)">R ICA / A1</text>
+        <text x="270" y="222" textAnchor="middle" fontSize="9" fill="var(--ink-muted)">L ICA / A1</text>
+
+        {revealed && (
+          <g className="diag-reveal">
+            <ellipse cx="182" cy="86" rx="20" ry="30" fill="var(--diag-lesion-fill)" stroke="var(--diag-lesion)" strokeWidth="2.2" strokeDasharray="4 2" />
+            <ellipse cx="238" cy="86" rx="20" ry="30" fill="var(--diag-lesion-fill)" stroke="var(--diag-lesion)" strokeWidth="2.2" strokeDasharray="4 2" />
+
+            <line x1="210" y1="138" x2="322" y2="140" stroke="var(--diag-lesion)" strokeWidth="1.2" />
+            <text x="326" y="138" fontSize="9.5" fontWeight="600" fill="var(--diag-lesion)">Unpaired Azygos A2</text>
+            <text x="326" y="150" fontSize="8.6" fill="var(--diag-lesion)">Single-Trunk Occlusion</text>
+
+            <text x="-18" y="76" fontSize="9.4" fontWeight="600" fill="var(--diag-lesion)">Bilateral Medial</text>
+            <text x="-18" y="88" fontSize="9" fill="var(--diag-lesion)">Frontal / Cingulate</text>
+            <text x="-18" y="100" fontSize="8.4" fill="var(--ink-muted)">→ Akinetic Mutism + Legs</text>
+          </g>
+        )}
+      </g>
+    </svg>
+  );
+}
+

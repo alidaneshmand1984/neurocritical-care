@@ -751,4 +751,382 @@ export const EVIDENCE_ITEMS = [
         'The trial benefit relied on administering dexamethasone 15–20 minutes before or WITH the first antibiotic dose to blunt the initial bacteriolytic cytokine surge; starting >4 hours after antibiotics lacks proven benefit. If started appropriately, continue for 4 days for confirmed S. pneumoniae (where unfavorable outcome dropped from 52% to 26%) and stop if Listeria or non-bacterial etiology is confirmed.',
     },
   },
+  {
+    id: 'ev-distal',
+    category: 'new_evidence',
+    studyDesign: 'Randomized Trial',
+    topicId: 'ischemic_stroke',
+    shortName: 'DISTAL',
+    citation: 'Psychogios M et al. N Engl J Med. 2025 Apr 10.',
+    publicationDate: '2025 Apr 10',
+    pmid: '39908430',
+    doi: '10.1056/NEJMoa2408954',
+    pubmedUrl: 'https://pubmed.ncbi.nlm.nih.gov/39908430/',
+    doiUrl: 'https://doi.org/10.1056/NEJMoa2408954',
+    summaryBasis: 'PubMed abstract (verified via NCBI E-utilities)',
+    bedsideQuestion:
+      'Within 24 hours of isolated medium or distal vessel occlusion (non-dominant/codominant M2, M3/M4, A1–A3, P1–P3), does endovascular thrombectomy improve 90-day disability distribution compared with best medical treatment alone?',
+    quickTake5Min:
+      'Neutral primary outcome (common OR for mRS shift 0.90, 95% CI 0.67–1.22; P = 0.50; n = 543, median NIHSS 6, 65.4% received IVT), with numerically higher sICH (5.9% vs 2.6%). Confirms ESCAPE-MeVO against routine MeVO/DMVO EVT.',
+    pico: {
+      population:
+        '543 adults (median age 77, median admission NIHSS 6 [IQR 5–9], 65.4% received IV thrombolysis) within 24h of isolated medium/distal vessel occlusion (M2 44.0%, M3 26.9%, P2 13.4%, P1 5.5%).',
+      intervention: 'Endovascular thrombectomy plus best medical treatment (n = 271).',
+      comparator: 'Best medical treatment alone (n = 272).',
+      primaryOutcome: 'Ordinal distribution of modified Rankin Scale (mRS) scores at 90 days.',
+      principalLimitation:
+        'Relatively mild median baseline deficit (NIHSS 6) and heterogeneous distal targets (M2 through M4, ACA, PCA); abstract does not detail reperfusion grades or dominant M2 subgroup separation.',
+    },
+    primaryResult: {
+      headline: 'No shift toward lower 90-day disability with EVT plus best medical therapy',
+      metrics: [
+        { label: 'Common OR (mRS Shift)', value: '0.90 (95% CI, 0.67 to 1.22; P = 0.50)' },
+        { label: '90-Day Mortality', value: '15.5% EVT vs 14.0% BMT' },
+        { label: 'Symptomatic ICH', value: '5.9% EVT vs 2.6% BMT' },
+        { label: 'Baseline IV Thrombolysis', value: '65.4% overall' },
+      ],
+      note: 'Published back-to-back with ESCAPE-MeVO (PMID 39908448); both trials independently converged on neutral efficacy.',
+    },
+    secondaryExploratory: [
+      'Predominant occlusions were non-dominant/codominant M2 (44.0%), M3 (26.9%), P2 (13.4%), and P1 (5.5%).',
+      'Symptomatic ICH was more than numerically doubled in the EVT arm (5.9% vs 2.6%) without offsetting functional benefit.',
+    ],
+    roundsAction: {
+      changesPractice: true,
+      summary:
+        'Reinforces medical-first management (prompt IV thrombolysis + secondary prevention) for isolated M3/M4, non-dominant M2, and distal ACA/PCA occlusions with mild-to-moderate NIHSS rather than routine catheter thrombectomy.',
+    },
+    externalQuestion:
+      'Comparing DISTAL (NEJM 2025) and ESCAPE-MeVO (NEJM 2025), are there any distal occlusion subsets (e.g., isolated P1 with high NIHSS or thrombolysis-ineligible proximal dominant M2) where EVT may still be individualized?',
+    teachOnRounds: {
+      fellowQuestion:
+        'Why did 65.4% IV thrombolysis use and a median NIHSS of 6 in DISTAL make it much harder for EVT to beat best medical treatment than in historic M1 LVO trials?',
+      attendingAnswer:
+        'Smaller distal clots have higher spontaneous and IV-thrombolysis recanalization rates and lower baseline disability ceilings, while smaller tortuous arteries carry higher perforation and sICH rates (5.9% vs 2.6%)—erasing the net benefit seen in proximal ICA/M1 LVO.',
+    },
+  },
+  {
+    id: 'ev-hemotion',
+    category: 'new_evidence',
+    studyDesign: 'Randomized Trial',
+    topicId: 'tbi',
+    shortName: 'HEMOTION',
+    citation: 'Turgeon AF et al. N Engl J Med. 2024 Aug 22.',
+    publicationDate: '2024 Aug 22',
+    pmid: '38869931',
+    doi: '10.1056/NEJMoa2404360',
+    pubmedUrl: 'https://pubmed.ncbi.nlm.nih.gov/38869931/',
+    doiUrl: 'https://doi.org/10.1056/NEJMoa2404360',
+    summaryBasis: 'PubMed abstract (verified via NCBI E-utilities)',
+    bedsideQuestion:
+      'In critically ill adults with moderate or severe TBI and anemia, does a liberal RBC transfusion threshold (≤10 g/dL) improve 6-month GOSE compared with a restrictive threshold (≤7 g/dL)?',
+    quickTake5Min:
+      'Neutral primary outcome: unfavorable 6-month GOSE (sliding dichotomy) occurred in 68.4% liberal vs 73.5% restrictive (adj ARD 5.4 pp, 95% CI -2.9 to 13.7), while ARDS quadrupled (3.3% vs 0.8%).',
+    pico: {
+      population: '742 critically ill adults with moderate or severe TBI and anemia (722 analyzed for 6-month primary outcome).',
+      intervention: 'Liberal RBC transfusion initiated at Hgb ≤10 g/dL (achieved median ICU Hgb 10.8 g/dL).',
+      comparator: 'Restrictive RBC transfusion initiated at Hgb ≤7 g/dL (achieved median ICU Hgb 8.8 g/dL).',
+      primaryOutcome: 'Unfavorable GOSE at 6 months categorized via baseline prognosis-adjusted sliding dichotomy.',
+      principalLimitation:
+        'Wide confidence interval (-2.9 to +13.7 percentage points) leaves room for modest benefit in survivors (some quality-of-life/FIM scales favored liberal), while contrasting with TRAIN’s positive <9 vs <7 g/dL result.',
+    },
+    primaryResult: {
+      headline: 'No statistically significant reduction in unfavorable 6-month sliding-dichotomy GOSE',
+      metrics: [
+        { label: 'Liberal (≤10 g/dL)', value: '249 / 364 (68.4%)' },
+        { label: 'Restrictive (≤7 g/dL)', value: '263 / 358 (73.5%)' },
+        { label: 'Adjusted Absolute Diff.', value: '5.4 pp (95% CI, -2.9 to 13.7)' },
+        { label: 'Median ICU Hgb Achieved', value: '10.8 vs 8.8 g/dL' },
+      ],
+      note: 'Primary endpoint crossed zero; mortality and depression did not differ between strategies.',
+    },
+    secondaryExploratory: [
+      'Among survivors, liberal transfusion was associated with higher scores on some (but not all) functional independence and quality-of-life scales (secondary/exploratory).',
+      'ARDS occurred in 3.3% of liberal-arm patients vs 0.8% of restrictive-arm patients; VTE was identical (8.4% vs 8.4%).',
+    ],
+    guidelineComparison: {
+      guidelineName: 'TRAIN Trial (JAMA Nov 2024, PMID 39382241)',
+      guidelineDate: 'Nov 2024',
+      guidelineStance:
+        'TRAIN (<9 vs <7 g/dL across TBI/aSAH/ICH) showed a 10.0% absolute reduction in unfavorable fixed GOSE 1–5 at 180 days (P = 0.002).',
+      studyResult:
+        'HEMOTION (TBI-only, ≤10 vs ≤7 g/dL, sliding dichotomy GOSE) showed a non-significant 5.4 pp difference with more ARDS (3.3% vs 0.8%).',
+      comparability:
+        'Both point in the same numerical direction against letting acute brain injury Hgb drop to 7 g/dL, while HEMOTION’s higher ceiling (median 10.8 g/dL) carried a pulmonary/ARDS cost—supporting an intermediate floor around 8–9 g/dL.',
+    },
+    roundsAction: {
+      changesPractice: false,
+      summary:
+        'Do not routinely transfuse moderate–severe TBI patients to maintain Hgb >10 g/dL given neutral primary GOSE and fourfold higher ARDS; instead synthesize HEMOTION + TRAIN by targeting an intermediate ~8–9 g/dL floor during active secondary-injury risk.',
+    },
+    externalQuestion:
+      'Synthesizing HEMOTION (NEJM 2024) and TRAIN (JAMA 2024), what hemoglobin trigger balances cerebral oxygen delivery against ARDS/TACO risk in severe TBI?',
+    teachOnRounds: {
+      fellowQuestion:
+        'Notice the median ICU hemoglobin in HEMOTION’s "restrictive (≤7 g/dL)" arm was actually 8.8 g/dL. How does that separation—and the 3.3% vs 0.8% ARDS rate—guide your ICU transfusion order?',
+      attendingAnswer:
+        'Maintaining Hgb above 10 g/dL required pushing median Hgb to 10.8 g/dL, quadrupled ARDS (3.3% vs 0.8%), and missed statistical significance on primary GOSE. Keeping Hgb safely ≥8–9 g/dL avoids deep anemia without chasing >10 g/dL transfusion volume overload.',
+    },
+  },
+  {
+    id: 'ev-aha-ais-2026',
+    category: 'new_evidence',
+    studyDesign: 'Practice Guideline',
+    topicId: 'ischemic_stroke',
+    shortName: '2026 AHA/ASA AIS Guideline',
+    citation: 'AHA/ASA Writing Group. Stroke. 2026 Aug.',
+    publicationDate: '2026 Aug',
+    pmid: '41582814',
+    doi: '10.1161/STR.0000000000000513',
+    pubmedUrl: 'https://pubmed.ncbi.nlm.nih.gov/41582814/',
+    doiUrl: 'https://doi.org/10.1161/STR.0000000000000513',
+    summaryBasis: 'PubMed abstract (verified via NCBI E-utilities)',
+    bedsideQuestion:
+      'What major domains were updated in the 2026 AHA/ASA Guideline for the Early Management of Patients With Acute Ischemic Stroke replacing the 2018/2019 guidelines?',
+    quickTake5Min:
+      'Replaces the 2018/2019 AIS guidelines (literature through Mar 2025): updates thrombolytic agent choice and eligibility, modifies thrombolysis contraindications, revises EVT eligibility criteria, updates hyperglycemia & dysphagia care, and adds focused pediatric AIS guidance.',
+    pico: {
+      population: 'Patients with acute ischemic stroke from prehospital evaluation through acute reperfusion, early ICU/in-hospital complication management, and early secondary prevention (including dedicated pediatric consideration).',
+      intervention: 'Updated 2026 AHA/ASA evidence-based clinical practice recommendations.',
+      comparator: '2018 AHA/ASA AIS Guideline and 2019 Update.',
+      primaryOutcome: 'Updated Class of Recommendation / Level of Evidence guidance across reperfusion and acute stroke care.',
+      principalLimitation:
+        'PubMed abstract outlines updated scope and literature cutoff (Sept–Dec 2024 search + high-impact articles through March 2025); consult the full Stroke guideline PDF for exact Class/LOE tables, dosing, and imaging cutoff thresholds.',
+    },
+    primaryResult: {
+      headline: 'Comprehensive replacement of 2018/2019 AIS guidelines incorporating trials through March 2025',
+      metrics: [
+        { label: 'Replaces', value: '2018 Guideline & 2019 Update' },
+        { label: 'Evidence Cutoff', value: 'Search Dec 2024 + key trials thru Mar 2025' },
+        { label: 'Core Updated Areas', value: 'Thrombolytic choice/contraindications, EVT eligibility' },
+        { label: 'In-Hospital Updates', value: 'Hyperglycemia, dysphagia & pediatric focus' },
+      ],
+      note: 'Only scope elements verified in the PubMed abstract are summarized here; open the DOI/PMID full guideline for specific numerical BP, ASPECTS, and time-window recommendation classes.',
+    },
+    secondaryExploratory: [
+      'Note: Trials published in April 2025 or later (such as ESCAPE-MeVO and DISTAL, published Apr 10, 2025) fall right at/after the March 2025 supplementary cutoff—verify institutional stroke protocols against both the 2026 guideline full text and post-March 2025 MeVO trials.',
+    ],
+    roundsAction: {
+      changesPractice: true,
+      summary:
+        'Review your stroke center’s acute thrombolysis eligibility/contraindication checklist, EVT imaging selection pathways, and inpatient hyperglycemia/dysphagia orders against the full 2026 AHA/ASA AIS Guideline text.',
+    },
+    externalQuestion:
+      'What are the exact Class I and Class IIa recommendation changes in the 2026 AHA/ASA Acute Ischemic Stroke Guideline regarding tenecteplase, extended-window thrombolysis, large-core EVT, and post-EVT blood pressure targets?',
+    teachOnRounds: {
+      fellowQuestion:
+        'Whenever a major society guideline drops (like the 2026 AHA/ASA AIS Guideline), why is checking the literature search cutoff date essential before assuming it settles every 2025–2026 trial?',
+      attendingAnswer:
+        'The 2026 AIS guideline completed its primary search in late 2024 with select additions through March 2025—meaning practice-shaping trials published afterward (like ESCAPE-MeVO and DISTAL in April 2025) require attending synthesis alongside the formal guideline tables.',
+    },
+  },
+  {
+    id: 'ev-aha-sah-2023',
+    category: 'new_evidence',
+    studyDesign: 'Practice Guideline',
+    topicId: 'sah',
+    shortName: '2023 AHA/ASA aSAH Guideline',
+    citation: 'Hoh BL et al. Stroke. 2023 Jul.',
+    publicationDate: '2023 Jul',
+    pmid: '37212182',
+    doi: '10.1161/STR.0000000000000436',
+    pubmedUrl: 'https://pubmed.ncbi.nlm.nih.gov/37212182/',
+    doiUrl: 'https://doi.org/10.1161/STR.0000000000000436',
+    summaryBasis: 'PubMed abstract (verified via NCBI E-utilities)',
+    bedsideQuestion:
+      'What is the evidence scope and update cycle of the 2023 AHA/ASA Aneurysmal Subarachnoid Hemorrhage Guideline replacing the 2012 guideline?',
+    quickTake5Min:
+      'Replaces the 2012 aSAH guideline with a decade of new trial evidence (literature searched through June 2022, key updates through Nov 2022) covering diagnosis, aneurysm securement, ICU fluid/hemodynamic care, DCI, and recovery—must now be read alongside newer 2024–2025 transfusion trials (SAHARA, TRAIN).',
+    pico: {
+      population: 'Patients with aneurysmal subarachnoid hemorrhage across diagnosis, aneurysm obliteration, neuro-ICU complication prevention, and recovery.',
+      intervention: 'Updated 2023 AHA/ASA patient-centric aSAH guideline recommendations.',
+      comparator: '2012 AHA/ASA aSAH Guideline.',
+      primaryOutcome: 'Updated Class of Recommendation and Level of Evidence framework across the aSAH care continuum.',
+      principalLimitation:
+        'Literature cutoff was November 2022—preceding major 2024–2025 neuro-ICU trials (SAHARA and TRAIN transfusion trials). Consult full guideline text for exact COR/LOE statements.',
+    },
+    primaryResult: {
+      headline: 'Replaced 11-year-old 2012 aSAH guideline with updated literature through November 2022',
+      metrics: [
+        { label: 'Replaces', value: '2012 AHA/ASA aSAH Guideline' },
+        { label: 'Primary Search Window', value: 'Mar–Jun 2022 (+ select studies thru Nov 2022)' },
+        { label: 'Post-Guideline Evidence Gap', value: 'Precedes SAHARA (2025) & TRAIN (2024)' },
+      ],
+      note: 'Summary strictly reflects the accessible PubMed abstract; open the verified DOI/PMID full guideline for exact recommendation tables (e.g., euvolemia, nimodipine, antifibrinolytics, BP targets, seizure prophylaxis).',
+    },
+    secondaryExploratory: [
+      'Pair this guideline with the 2025 SAHARA RCT (PMID 39655786) and 2024 TRAIN RCT (PMID 39382241) when deciding RBC transfusion triggers during the DCI window.',
+    ],
+    roundsAction: {
+      changesPractice: false,
+      summary:
+        'Use the 2023 AHA/ASA aSAH Guideline as your baseline ICU framework, while actively layering post-2022 randomized evidence (such as SAHARA and TRAIN for anemia thresholds) on top of its Nov 2022 evidence cutoff.',
+    },
+    externalQuestion:
+      'Summarize the highest-impact Class I and Class III (Harm/No Benefit) changes in the 2023 AHA/ASA aSAH Guideline compared with 2012—specifically regarding antifibrinolytics, prophylactic hypervolemia, statins, magnesium, and seizure prophylaxis.',
+    teachOnRounds: {
+      fellowQuestion:
+        'Why do we explicitly teach fellows to check the evidence-cutoff date of the 2023 AHA/ASA aSAH guideline when managing hemoglobin and transfusion thresholds on rounds?',
+      attendingAnswer:
+        'Because its evidence review closed in November 2022—before both TRAIN (JAMA Nov 2024) and SAHARA (NEJM Mar 2025) reported randomized transfusion outcomes. Guidelines anchor baseline care, but attendings must bridge the post-cutoff trial gap.',
+    },
+  },
+  {
+    id: 'ev-interact3',
+    category: 'new_evidence',
+    studyDesign: 'Randomized Trial',
+    topicId: 'ich',
+    shortName: 'INTERACT3',
+    citation: 'Ma L et al. Lancet. 2023 Jul 01.',
+    publicationDate: '2023 Jul 1',
+    pmid: '37245517',
+    doi: '10.1016/S0140-6736(23)00806-1',
+    pubmedUrl: 'https://pubmed.ncbi.nlm.nih.gov/37245517/',
+    doiUrl: 'https://doi.org/10.1016/S0140-6736(23)00806-1',
+    summaryBasis: 'PubMed abstract (verified via NCBI E-utilities)',
+    bedsideQuestion:
+      'In acute spontaneous ICH, does implementing a protocolized early care bundle (intensive BP lowering + physiological control of glucose, fever, and anticoagulation reversal) improve functional outcome?',
+    quickTake5Min:
+      'Positive stepped-wedge cluster RCT across 121 hospitals (n = 7,036 mITT): lower likelihood of poor functional outcome (common OR 0.86, 95% CI 0.76–0.97; P = 0.015) and fewer serious adverse events (16.0% vs 20.1%, P = 0.0098).',
+    pico: {
+      population: '7,036 adults with acute ICH enrolled across 121 hospitals in 10 countries (3,221 care bundle, 3,815 usual care; primary outcome available in 2,892 vs 3,363).',
+      intervention: 'Goal-directed acute care bundle protocol for early intensive blood pressure lowering and physiological control (glycemic, temperature, and anticoagulation management) within several hours of onset.',
+      comparator: 'Usual institutional care.',
+      primaryOutcome: 'Ordinal shift in modified Rankin Scale (mRS) functional outcome.',
+      principalLimitation:
+        'Stepped-wedge cluster design conducted predominantly in low- and middle-income countries (22 randomized hospitals withdrew before enrollment); cannot isolate the individual contribution of each bundle component.',
+    },
+    primaryResult: {
+      headline: '14% lower odds of poor functional outcome plus significantly fewer serious adverse events',
+      metrics: [
+        { label: 'mRS Common Odds Ratio', value: '0.86 (95% CI, 0.76 to 0.97; P = 0.015)' },
+        { label: 'Adjusted Sensitivity cOR', value: '0.84 (95% CI, 0.73 to 0.97; P = 0.017)' },
+        { label: 'Serious Adverse Events', value: '16.0% bundle vs 20.1% usual care (P = 0.0098)' },
+        { label: 'mITT Sample Size', value: '7,036 patients (121 hospitals)' },
+      ],
+      note: 'Consistent across sensitivity analyses adjusting for country, patient variables, and multiple imputation for missing data.',
+    },
+    secondaryExploratory: [
+      'Demonstrates that reliable, time-critical execution of a multi-domain physiological bundle outperforms piecemeal ad-hoc medical management in acute ICH.',
+    ],
+    roundsAction: {
+      changesPractice: true,
+      summary:
+        'Treat acute ICH as a time-critical "code" care bundle—simultaneously hitting early smooth BP control, rapid anticoagulation reversal, normoglycemia, and strict fever prevention rather than fixing BP alone while leaving fever or hyperglycemia unaddressed.',
+    },
+    externalQuestion:
+      'What were the exact physiological targets and time-to-target metrics (SBP, glucose, temperature, INR reversal) used in the INTERACT3 care bundle protocol, and how do they align with US/European ICH centers?',
+    teachOnRounds: {
+      fellowQuestion:
+        'When a single-intervention trial like ATACH-2 was neutral for intensive BP lowering alone, why did INTERACT3 succeed with a common OR of 0.86 and lower serious adverse events?',
+      attendingAnswer:
+        'INTERACT3 bundled smooth early BP lowering WITH structured fever control, glycemic control, and rapid anticoagulation reversal as a unified early care pathway—reducing secondary physiological insults simultaneously and lowering overall SAEs (16.0% vs 20.1%).',
+    },
+  },
+  {
+    id: 'ev-attention',
+    category: 'foundational_review',
+    studyDesign: 'Randomized Trial',
+    topicId: 'ischemic_stroke',
+    shortName: 'ATTENTION',
+    citation: 'Tao C et al. N Engl J Med. 2022 Oct 13.',
+    publicationDate: '2022 Oct 13',
+    pmid: '36239644',
+    doi: '10.1056/NEJMoa2206317',
+    pubmedUrl: 'https://pubmed.ncbi.nlm.nih.gov/36239644/',
+    doiUrl: 'https://doi.org/10.1056/NEJMoa2206317',
+    summaryBasis: 'PubMed abstract (verified via NCBI E-utilities)',
+    bedsideQuestion:
+      'In acute moderate-to-severe basilar-artery occlusion presenting within 12 hours, does endovascular thrombectomy improve 90-day functional status and survival over best medical care?',
+    quickTake5Min:
+      'Foundational landmark: 90-day good functional status (mRS 0–3) doubled (46% EVT vs 23% control; aRR 2.06, 95% CI 1.46–2.91; P < 0.001) and 90-day mortality dropped sharply (37% vs 55%; aRR 0.66, 95% CI 0.52–0.82).',
+    pico: {
+      population: '340 adults across 36 Chinese centers within 12 hours of acute basilar-artery occlusion (226 EVT, 114 best medical care; IVT given in 31% vs 34%).',
+      intervention: 'Endovascular thrombectomy plus best medical care (2:1 randomization).',
+      comparator: 'Best medical care alone.',
+      primaryOutcome: 'Good functional status (mRS 0–3) at 90 days.',
+      principalLimitation:
+        'Enrolled exclusively in China (higher intracranial atherosclerotic disease prevalence) with ~32% IV thrombolysis rate; procedural complications occurred in 14% and sICH in 5% vs 0%.',
+    },
+    primaryResult: {
+      headline: 'Doubled 90-day mRS 0–3 (46% vs 23%) and cut 90-day mortality by 18 percentage points',
+      metrics: [
+        { label: 'EVT mRS 0–3 (90d)', value: '104 / 226 (46%)' },
+        { label: 'Control mRS 0–3 (90d)', value: '26 / 114 (23%)' },
+        { label: 'Adjusted Rate Ratio', value: '2.06 (95% CI, 1.46 to 2.91; P < 0.001)' },
+        { label: '90-Day Mortality', value: '37% EVT vs 55% control (aRR 0.66; 95% CI 0.52–0.82)' },
+      ],
+      note: 'Concordant with BAOCHE (6–24h window); definitively reversed earlier neutral BASICS/BEST uncertainty in moderate-to-severe BAO.',
+    },
+    secondaryExploratory: [
+      'Symptomatic ICH (24–72h): 12 patients (5%) in EVT vs 0% in control.',
+      'Procedural complications occurred in 14% of EVT patients, including 1 death from arterial perforation.',
+    ],
+    roundsAction: {
+      changesPractice: false,
+      summary:
+        'Foundational standard: activate emergent thrombectomy for acute moderate-to-severe basilar-artery occlusion within 12 hours (and up to 24h in eligible BAOCHE profiles) without waiting for clinical deterioration.',
+    },
+    externalQuestion:
+      'In acute basilar-artery occlusion, how do ATTENTION and BAOCHE guide EVT selection for mild baseline deficits (NIHSS <10) and intracranial atherosclerotic rescue stenting?',
+    teachOnRounds: {
+      fellowQuestion:
+        'Why did ATTENTION achieve such a massive benefit (NNT ~4.3 for mRS 0–3) compared with the earlier neutral BASICS trial?',
+      attendingAnswer:
+        'ATTENTION enrolled moderate-to-severe basilar occlusions (excluding very mild deficits where medical care already does well) with minimal crossover and modern thrombectomy workflows, showing both a 23-point absolute gain in mRS 0–3 and an 18-point absolute mortality reduction.',
+    },
+  },
+  {
+    id: 'ev-rescueicp',
+    category: 'foundational_review',
+    studyDesign: 'Randomized Trial',
+    topicId: 'tbi',
+    shortName: 'RESCUEicp',
+    citation: 'Hutchinson PJ et al. N Engl J Med. 2016 Sep 22.',
+    publicationDate: '2016 Sep 22',
+    pmid: '27602507',
+    doi: '10.1056/NEJMoa1605215',
+    pubmedUrl: 'https://pubmed.ncbi.nlm.nih.gov/27602507/',
+    doiUrl: 'https://doi.org/10.1056/NEJMoa1605215',
+    summaryBasis: 'PubMed abstract (verified via NCBI E-utilities)',
+    bedsideQuestion:
+      'In severe TBI with refractory intracranial hypertension (>25 mmHg despite tier 1–2 therapy), does secondary decompressive craniectomy reduce mortality—and what functional state do salvaged survivors achieve?',
+    quickTake5Min:
+      'Foundational trade-off: at 6 months, decompressive craniectomy cut mortality nearly in half (26.9% vs 48.9%) but increased vegetative state (8.5% vs 2.1%) and severe disability (lower 21.9% vs 14.4%, upper 15.4% vs 8.0%), with similar moderate/good recovery.',
+    pico: {
+      population: '408 patients aged 10–65 with severe TBI and refractory elevated ICP >25 mmHg despite medical management.',
+      intervention: 'Secondary decompressive craniectomy plus ongoing medical care (n = 201 analyzed at 6m).',
+      comparator: 'Ongoing medical care including barbiturate coma option (n = 188 analyzed at 6m).',
+      primaryOutcome: 'Ordinal distribution of Extended Glasgow Outcome Scale (GOS-E) at 6 months.',
+      principalLimitation:
+        'Proportional-odds assumption was rejected (forcing descriptive GOS-E reporting); substantial crossover from medical arm to surgery occurred; survival gain concentrated in dependent states.',
+    },
+    primaryResult: {
+      headline: '22% absolute mortality reduction traded for higher vegetative state and severe disability (P < 0.001)',
+      metrics: [
+        { label: '6-Month Death', value: '26.9% surgery vs 48.9% medical' },
+        { label: 'Vegetative State (6m)', value: '8.5% vs 2.1%' },
+        { label: 'Lower / Upper Severe Disab.', value: '21.9% vs 14.4% / 15.4% vs 8.0%' },
+        { label: 'Moderate + Good Recovery', value: '27.4% vs 26.6%' },
+      ],
+      note: 'At 12 months, death was 30.4% vs 52.0%, upper severe disability (independent at home) 13.4% vs 3.9%, and moderate+good recovery 32.0% vs 28.5%.',
+    },
+    secondaryExploratory: [
+      'Median hours with ICP >25 mmHg after randomization: 5.0h surgical vs 17.0h medical (P < 0.001).',
+      'Surgical adverse events were higher: 16.3% vs 9.2% (P = 0.03).',
+    ],
+    roundsAction: {
+      changesPractice: false,
+      summary:
+        'Foundational goals-of-care benchmark: counsel families transparently before secondary decompressive craniectomy that surgery strongly reduces death (26.9% vs 48.9%), primarily by shifting patients into severe disability (including home-independent upper severe disability) or vegetative state rather than doubling full recovery.',
+    },
+    externalQuestion:
+      'How do the 24-month RESCUEicp follow-up results (JAMA Neurol 2022) and DECRA trial refine patient selection and family counseling for secondary decompressive craniectomy in severe TBI?',
+    teachOnRounds: {
+      fellowQuestion:
+        'When counseling a surrogate before secondary decompressive craniectomy for refractory ICP >25 mmHg, what is the exact RESCUEicp distinction between "lower severe disability" and "upper severe disability" on GOS-E?',
+      attendingAnswer:
+        'Lower severe disability means dependence on others for daily care inside the home, whereas upper severe disability means independence at home (able to be left alone ≥8h) while unable to return to work/independent community travel. At 6 months, craniectomy shifted survivors into BOTH categories (21.9% vs 14.4% lower; 15.4% vs 8.0% upper) plus vegetative state (8.5% vs 2.1%)—so surrogate values around dependence must drive the decision.',
+    },
+  },
 ];

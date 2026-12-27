@@ -9,10 +9,12 @@ import {
   Sun,
   ChevronLeft,
   ChevronRight,
+  Shuffle,
   WifiOff,
   CheckCircle2,
   Clock,
   Info,
+  Sparkles,
 } from 'lucide-react';
 import { BrandLogo } from './components/BrandLogo';
 import { EvidenceCard } from './components/EvidenceCard';
@@ -27,6 +29,11 @@ import { EVIDENCE_ITEMS } from './data/evidenceItems';
 import { LOCALIZATION_CASES } from './data/localizationCases';
 import { BEDSIDE_PEARLS } from './data/bedsidePearls';
 import { searchRecentPubmed } from './utils/pubmedClient';
+import {
+  articleToDynamicEvidenceCard,
+  isWeeklyCheckDue,
+  getNextWeeklyCheckIso,
+} from './utils/weeklyEvidenceEngine';
 
 function formatShortDate(iso) {
   if (!iso) return 'Not yet verified';
@@ -35,20 +42,33 @@ function formatShortDate(iso) {
   return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
 }
 
+// Deterministic daily calendar seed so Today's Brief advances automatically each day
+function getTodayDayIndex() {
+  const now = new Date();
+  const utcDay = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  return Math.floor(utcDay / (24 * 60 * 60 * 1000));
+}
+
 export default function App() {
   const {
     state,
     setSessionMode,
     toggleTheme,
     stepBrief,
+    setBriefOffset,
     toggleBookmark,
     setTopicMastery,
     markCardCompleted,
     recordQuizAttempt,
     setLastSuccessfulSearch,
+    saveWeeklySync,
   } = useLearningState();
 
   const [activeTab, setActiveTab] = useState('brief'); // 'brief' | 'pubmed' | 'review' | 'browse' | 'saved'
+  const [evidenceFilter, setEvidenceFilter] = useState('all'); // 'all' | 'weekly' | 'curated'
+  const [bundledWeekly, setBundledWeekly] = useState({ generatedAt: null, cards: [] });
+  const [weeklySyncing, setWeeklySyncing] = useState(false);
+
   const [pubmedState, setPubmedState] = useState({
     loading: true,
     status: 'idle', // 'idle' | 'ok' | 'error'
@@ -56,6 +76,8 @@ export default function App() {
     noImportantNewPaper: false,
     articles: [],
   });
+
+  const curatedPmids = useMemo(() => new Set(EVIDENCE_ITEMS.map((e) => String(e.pmid))), []);
 
   const runPubmedSearch = useCallback(
     async ({ topic = 'all', q = '', simulateFailure = false, simulateEmpty = false } = {}) => {
@@ -82,7 +104,6 @@ export default function App() {
           }
         }
 
-        // Static hosting (GitHub Pages) or fallback: call CORS-enabled NCBI PubMed E-utilities directly
         if (!data) {
           data = await searchRecentPubmed({
             topic,
@@ -103,6 +124,7 @@ export default function App() {
           noImportantNewPaper: Boolean(data.noImportantNewPaper),
           articles: Array.isArray(data.articles) ? data.articles : [],
         });
+        return data;
       } catch (err) {
         setPubmedState({
           loading: false,
@@ -111,17 +133,117 @@ export default function App() {
           noImportantNewPaper: false,
           articles: [],
         });
+        return null;
       }
     },
     [setLastSuccessfulSearch]
   );
 
-  useEffect(() => {
-    runPubmedSearch({ topic: 'all' });
-  }, [runPubmedSearch]);
+  // Weekly automated PubMed evidence check (scans key domains and converts new high-rank papers into structured cards)
+  const runWeeklyEvidenceSync = useCallback(async () => {
+    setWeeklySyncing(true);
+    try {
+      const scanTopics = ['all', 'ich', 'sah', 'ischemic_stroke', 'tbi'];
+      const discovered = new Map();
 
-  // Separate New Evidence vs Foundational Review pools
-  const newEvidencePool = useMemo(
+      for (const topic of scanTopics) {
+        try {
+          const data = await searchRecentPubmed({ topic, retmax: 8 });
+          for (const art of data.articles || []) {
+            if (!art.pmid || curatedPmids.has(String(art.pmid))) continue;
+            if (!art.hasAbstract) continue;
+            if (/\bpediatric\b|\bpaediatric\b|\bchildren\b|\bneonatal\b|\binfant\b/i.test(art.title)) {
+              continue;
+            }
+            const existing = discovered.get(art.pmid);
+            if (!existing || (art.ranking?.total || 0) > (existing.ranking?.total || 0)) {
+              discovered.set(art.pmid, art);
+            }
+          }
+        } catch {
+          // Continue scanning other topics even if one rate-limits
+        }
+        await new Promise((r) => setTimeout(r, 420));
+      }
+
+      const nowIso = new Date().toISOString();
+      const newCards = [...discovered.values()]
+        .sort((a, b) => (b.ranking?.total || 0) - (a.ranking?.total || 0))
+        .slice(0, 12)
+        .map((art) => articleToDynamicEvidenceCard(art, nowIso));
+
+      if (newCards.length > 0) {
+        saveWeeklySync(newCards, nowIso);
+      } else {
+        saveWeeklySync([], nowIso);
+      }
+    } finally {
+      setWeeklySyncing(false);
+    }
+  }, [curatedPmids, saveWeeklySync]);
+
+  // Startup: (1) load pre-synced weekly JSON feed, (2) run live PubMed check, (3) auto-trigger weekly browser check if >=7 days old
+  useEffect(() => {
+    let cancelled = false;
+
+    async function initEvidence() {
+      let bundledTimestamp = null;
+      try {
+        const res = await fetch('./data/weekly-evidence.json', { cache: 'no-cache' });
+        if (res.ok) {
+          const json = await res.json();
+          if (!cancelled && Array.isArray(json.cards)) {
+            bundledTimestamp = json.generatedAt || null;
+            setBundledWeekly({ generatedAt: bundledTimestamp, cards: json.cards });
+            if (bundledTimestamp) {
+              setLastSuccessfulSearch(bundledTimestamp);
+            }
+          }
+        }
+      } catch {
+        // Offline or missing static feed; live PubMed check below will handle it
+      }
+
+      await runPubmedSearch({ topic: 'all' });
+
+      // Determine latest weekly sync timestamp across bundled GitHub Actions feed & browser localStorage
+      const localTs = Date.parse(state.weeklySync?.lastCheckedIso || '') || 0;
+      const bundledTs = Date.parse(bundledTimestamp || '') || 0;
+      const latestIso =
+        Math.max(localTs, bundledTs) > 0
+          ? new Date(Math.max(localTs, bundledTs)).toISOString()
+          : null;
+
+      if (!cancelled && isWeeklyCheckDue(latestIso)) {
+        runWeeklyEvidenceSync();
+      }
+    }
+
+    initEvidence();
+    return () => {
+      cancelled = true;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Merge curated + bundled weekly + browser-synced weekly cards (deduplicated by PMID)
+  const weeklyDynamicCards = useMemo(() => {
+    const byPmid = new Map();
+    for (const c of bundledWeekly.cards || []) {
+      if (c?.pmid && !curatedPmids.has(String(c.pmid))) byPmid.set(String(c.pmid), c);
+    }
+    for (const c of state.weeklySync?.cards || []) {
+      if (c?.pmid && !curatedPmids.has(String(c.pmid))) byPmid.set(String(c.pmid), c);
+    }
+    return [...byPmid.values()].sort((a, b) => (b.rankScore || 0) - (a.rankScore || 0));
+  }, [bundledWeekly.cards, state.weeklySync?.cards, curatedPmids]);
+
+  const allEvidenceItems = useMemo(
+    () => [...EVIDENCE_ITEMS, ...weeklyDynamicCards],
+    [weeklyDynamicCards]
+  );
+
+  const curatedNewPool = useMemo(
     () => EVIDENCE_ITEMS.filter((e) => e.category === 'new_evidence'),
     []
   );
@@ -130,17 +252,59 @@ export default function App() {
     []
   );
 
-  // Determine whether Today's Brief Card 1 should show a clearly labeled Foundational Review fallback
+  // Interleave curated landmark evidence & weekly live PubMed picks so Today's Brief stays dynamic
+  const interleavedNewEvidencePool = useMemo(() => {
+    if (evidenceFilter === 'weekly' && weeklyDynamicCards.length > 0) {
+      return weeklyDynamicCards;
+    }
+    if (evidenceFilter === 'curated') {
+      return curatedNewPool;
+    }
+    const out = [];
+    const maxLen = Math.max(curatedNewPool.length, weeklyDynamicCards.length);
+    for (let i = 0; i < maxLen; i += 1) {
+      if (i < curatedNewPool.length) out.push(curatedNewPool[i]);
+      if (i < weeklyDynamicCards.length) out.push(weeklyDynamicCards[i]);
+    }
+    return out;
+  }, [evidenceFilter, curatedNewPool, weeklyDynamicCards]);
+
+  // Prioritize topics marked Weak in localization/pearl order while keeping smooth daily calendar rotation
+  const daySeed = useMemo(() => getTodayDayIndex(), []);
+  const rotationIndex = daySeed + state.briefOffset;
+
   const useFoundationalFallback =
     pubmedState.status === 'error' ||
     (pubmedState.status === 'ok' && pubmedState.noImportantNewPaper);
 
   const todayEvidence = useFoundationalFallback
-    ? foundationalPool[state.briefOffset % foundationalPool.length]
-    : newEvidencePool[state.briefOffset % newEvidencePool.length];
+    ? foundationalPool[rotationIndex % foundationalPool.length]
+    : interleavedNewEvidencePool[rotationIndex % interleavedNewEvidencePool.length];
 
-  const todayLocalization = LOCALIZATION_CASES[state.briefOffset % LOCALIZATION_CASES.length];
-  const todayPearl = BEDSIDE_PEARLS[state.briefOffset % BEDSIDE_PEARLS.length];
+  const todayLocalization = LOCALIZATION_CASES[rotationIndex % LOCALIZATION_CASES.length];
+  const todayPearl = BEDSIDE_PEARLS[rotationIndex % BEDSIDE_PEARLS.length];
+
+  const handleShuffleBrief = () => {
+    const jump = 1 + Math.floor(Math.random() * 5);
+    setBriefOffset(state.briefOffset + jump);
+  };
+
+  const latestWeeklyCheckIso = useMemo(() => {
+    const a = Date.parse(state.weeklySync?.lastCheckedIso || '') || 0;
+    const b = Date.parse(bundledWeekly.generatedAt || '') || 0;
+    const latest = Math.max(a, b);
+    return latest > 0 ? new Date(latest).toISOString() : state.lastSuccessfulSearch;
+  }, [state.weeklySync?.lastCheckedIso, bundledWeekly.generatedAt, state.lastSuccessfulSearch]);
+
+  const weeklySyncMeta = useMemo(
+    () => ({
+      dynamicCount: weeklyDynamicCards.length,
+      lastCheckedIso: latestWeeklyCheckIso,
+      nextCheckIso: getNextWeeklyCheckIso(latestWeeklyCheckIso),
+      syncing: weeklySyncing,
+    }),
+    [weeklyDynamicCards.length, latestWeeklyCheckIso, weeklySyncing]
+  );
 
   const fallbackBanner = useMemo(() => {
     if (pubmedState.status === 'error') {
@@ -279,7 +443,9 @@ export default function App() {
                     <Clock size={13} />
                     <span>{todayFormatted}</span>
                     <span className="meta-dot">•</span>
-                    <span>Fellowship Level</span>
+                    <span>
+                      {allEvidenceItems.length} Evidence • {LOCALIZATION_CASES.length} Cases • {BEDSIDE_PEARLS.length} Pearls
+                    </span>
                   </div>
                   <h1 className="page-title" id="brief-page-heading">
                     {state.sessionMode === '5min'
@@ -300,7 +466,7 @@ export default function App() {
                       <ChevronLeft size={16} />
                     </button>
                     <span className="stepper-label mono">
-                      {state.briefOffset === 0 ? 'Today' : `Rotation +${state.briefOffset}`}
+                      {state.briefOffset === 0 ? 'Today' : `Brief +${state.briefOffset}`}
                     </span>
                     <button
                       type="button"
@@ -312,10 +478,20 @@ export default function App() {
                       <ChevronRight size={16} />
                     </button>
                   </div>
+                  <button
+                    type="button"
+                    className="btn-secondary btn-sm"
+                    onClick={handleShuffleBrief}
+                    title="Load a fresh combination of evidence, localization case, and bedside pearl"
+                    data-testid="shuffle-brief-btn"
+                  >
+                    <Shuffle size={14} />
+                    <span>New Mix</span>
+                  </button>
                 </div>
               </div>
 
-              {/* Compact Progress + Evidence Pipeline Status Strip */}
+              {/* Compact Progress + Weekly Sync + Evidence Pipeline Status Strip */}
               <div className="brief-status-strip">
                 <div className="brief-progress-pill" data-testid="brief-progress">
                   <span className="progress-track" aria-hidden="true">
@@ -328,6 +504,33 @@ export default function App() {
                 </div>
 
                 <div className="pipeline-inline-status">
+                  {weeklyDynamicCards.length > 0 && !useFoundationalFallback && (
+                    <div className="brief-source-pills" role="group" aria-label="Evidence stream filter">
+                      <button
+                        type="button"
+                        className={`mini-pill-btn ${evidenceFilter === 'all' ? 'is-active' : ''}`}
+                        onClick={() => setEvidenceFilter('all')}
+                      >
+                        All
+                      </button>
+                      <button
+                        type="button"
+                        className={`mini-pill-btn ${evidenceFilter === 'weekly' ? 'is-active' : ''}`}
+                        onClick={() => setEvidenceFilter('weekly')}
+                        data-testid="filter-weekly-brief"
+                      >
+                        <Sparkles size={11} /> Weekly ({weeklyDynamicCards.length})
+                      </button>
+                      <button
+                        type="button"
+                        className={`mini-pill-btn ${evidenceFilter === 'curated' ? 'is-active' : ''}`}
+                        onClick={() => setEvidenceFilter('curated')}
+                      >
+                        Landmarks
+                      </button>
+                    </div>
+                  )}
+
                   {pubmedState.status === 'error' ? (
                     <button
                       type="button"
@@ -356,7 +559,7 @@ export default function App() {
                     >
                       <CheckCircle2 size={13} />
                       <span>
-                        PubMed Live • Verified {formatShortDate(state.lastSuccessfulSearch)}
+                        Weekly PubMed Sync • {formatShortDate(latestWeeklyCheckIso)}
                       </span>
                     </button>
                   )}
@@ -375,7 +578,7 @@ export default function App() {
                 onSetTopicMastery={setTopicMastery}
                 isCompleted={Boolean(state.completedCards[todayEvidence.id])}
                 onToggleCompleted={markCardCompleted}
-                lastSuccessfulSearch={state.lastSuccessfulSearch}
+                lastSuccessfulSearch={latestWeeklyCheckIso}
                 fallbackBanner={fallbackBanner}
               />
 
@@ -405,7 +608,9 @@ export default function App() {
         {activeTab === 'pubmed' && (
           <PubMedLivePanel
             pubmedState={pubmedState}
-            lastSuccessfulSearch={state.lastSuccessfulSearch}
+            lastSuccessfulSearch={latestWeeklyCheckIso}
+            weeklySyncMeta={weeklySyncMeta}
+            onRunWeeklySync={runWeeklyEvidenceSync}
             onRunSearch={(opts) => runPubmedSearch(opts)}
             onSimulateFailure={() => runPubmedSearch({ simulateFailure: true })}
             onSimulateEmpty={() => runPubmedSearch({ simulateEmpty: true })}
@@ -415,6 +620,7 @@ export default function App() {
 
         {activeTab === 'review' && (
           <ReviewQueueView
+            evidenceItems={allEvidenceItems}
             sessionMode={state.sessionMode}
             spacedRepetition={state.spacedRepetition}
             topicMastery={state.topicMastery}
@@ -424,12 +630,13 @@ export default function App() {
             onSetTopicMastery={setTopicMastery}
             onToggleCompleted={markCardCompleted}
             onRecordAttempt={recordQuizAttempt}
-            lastSuccessfulSearch={state.lastSuccessfulSearch}
+            lastSuccessfulSearch={latestWeeklyCheckIso}
           />
         )}
 
         {activeTab === 'browse' && (
           <BrowseView
+            evidenceItems={allEvidenceItems}
             sessionMode={state.sessionMode}
             bookmarks={state.bookmarks}
             onToggleBookmark={toggleBookmark}
@@ -438,12 +645,13 @@ export default function App() {
             completedCards={state.completedCards}
             onToggleCompleted={markCardCompleted}
             onRecordAttempt={recordQuizAttempt}
-            lastSuccessfulSearch={state.lastSuccessfulSearch}
+            lastSuccessfulSearch={latestWeeklyCheckIso}
           />
         )}
 
         {activeTab === 'saved' && (
           <SavedView
+            evidenceItems={allEvidenceItems}
             sessionMode={state.sessionMode}
             bookmarks={state.bookmarks}
             onToggleBookmark={toggleBookmark}
@@ -452,13 +660,13 @@ export default function App() {
             completedCards={state.completedCards}
             onToggleCompleted={markCardCompleted}
             onRecordAttempt={recordQuizAttempt}
-            lastSuccessfulSearch={state.lastSuccessfulSearch}
+            lastSuccessfulSearch={latestWeeklyCheckIso}
           />
         )}
 
         <footer className="app-footer">
           <p>
-            <strong>Neurocritical Care</strong> — Personal continuing medical education using fictional teaching vignettes. No patient data (PHI) is collected or stored; progress saves locally in this browser.
+            <strong>Neurocritical Care</strong> — Personal continuing medical education using fictional teaching vignettes. No patient data (PHI) is collected or stored; progress &amp; weekly PubMed discoveries save locally in this browser.
           </p>
         </footer>
       </main>

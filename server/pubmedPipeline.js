@@ -296,6 +296,9 @@ export async function searchRecentPubmed({ topic = 'all', customQuery = '', retm
       return payload;
     }
 
+    // Respect NCBI E-utilities rate limit (<3 req/sec without API key)
+    await new Promise((r) => setTimeout(r, 360));
+
     const fetchParams = new URLSearchParams({
       db: 'pubmed',
       id: idList.join(','),

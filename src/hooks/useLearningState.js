@@ -11,6 +11,10 @@ const DEFAULT_STATE = {
   completedCards: {}, // { [cardId]: isoString }
   spacedRepetition: {}, // { [cardId]: { cardId, cardType, misses, streak, intervalDays, nextReviewAt, lastResult } }
   lastSuccessfulSearch: '2026-12-26T22:50:00.000Z',
+  weeklySync: {
+    lastCheckedIso: null,
+    cards: [], // Dynamically ingested PubMed weekly evidence cards
+  },
 };
 
 function loadState() {
@@ -25,6 +29,13 @@ function loadState() {
       topicMastery: parsed.topicMastery && typeof parsed.topicMastery === 'object' ? parsed.topicMastery : {},
       completedCards: parsed.completedCards && typeof parsed.completedCards === 'object' ? parsed.completedCards : {},
       spacedRepetition: parsed.spacedRepetition && typeof parsed.spacedRepetition === 'object' ? parsed.spacedRepetition : {},
+      weeklySync:
+        parsed.weeklySync && typeof parsed.weeklySync === 'object'
+          ? {
+              lastCheckedIso: parsed.weeklySync.lastCheckedIso || null,
+              cards: Array.isArray(parsed.weeklySync.cards) ? parsed.weeklySync.cards : [],
+            }
+          : DEFAULT_STATE.weeklySync,
     };
   } catch {
     return DEFAULT_STATE;
@@ -111,7 +122,6 @@ export function useLearningState() {
       const now = Date.now();
       let updated;
       if (!isCorrect) {
-        // Missed question: immediately due in Spaced Repetition Review Queue
         updated = {
           ...existing,
           cardType,
@@ -154,6 +164,31 @@ export function useLearningState() {
     setState((prev) => ({ ...prev, lastSuccessfulSearch: iso }));
   }, []);
 
+  const saveWeeklySync = useCallback((cards, checkedIso) => {
+    setState((prev) => {
+      const byPmid = new Map();
+      // Preserve previously discovered weekly cards, update/prepend newly synced ones
+      for (const oldCard of prev.weeklySync?.cards || []) {
+        if (oldCard?.pmid) byPmid.set(String(oldCard.pmid), oldCard);
+      }
+      for (const newCard of cards || []) {
+        if (newCard?.pmid) byPmid.set(String(newCard.pmid), newCard);
+      }
+      const merged = [...byPmid.values()]
+        .sort((a, b) => (b.rankScore || 0) - (a.rankScore || 0))
+        .slice(0, 24);
+
+      return {
+        ...prev,
+        lastSuccessfulSearch: checkedIso || prev.lastSuccessfulSearch,
+        weeklySync: {
+          lastCheckedIso: checkedIso || new Date().toISOString(),
+          cards: merged,
+        },
+      };
+    });
+  }, []);
+
   return {
     state,
     setSessionMode,
@@ -165,5 +200,6 @@ export function useLearningState() {
     markCardCompleted,
     recordQuizAttempt,
     setLastSuccessfulSearch,
+    saveWeeklySync,
   };
 }
