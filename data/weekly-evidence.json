@@ -1,0 +1,953 @@
+{
+  "schemaVersion": 1,
+  "cadence": "weekly",
+  "generatedAt": "2026-12-28T20:41:38.224Z",
+  "nextScheduledSync": "2027-01-04T20:41:38.228Z",
+  "source": "NCBI PubMed E-utilities API (esearch + efetch XML)",
+  "scannedTopics": [
+    {
+      "topic": "all",
+      "count": 8
+    },
+    {
+      "topic": "ischemic_stroke",
+      "count": 8
+    },
+    {
+      "topic": "ich",
+      "count": 8
+    },
+    {
+      "topic": "sah",
+      "count": 8
+    },
+    {
+      "topic": "tbi",
+      "count": 8
+    },
+    {
+      "topic": "status_epilepticus",
+      "count": 8
+    },
+    {
+      "topic": "cardiac_arrest",
+      "count": 8
+    },
+    {
+      "topic": "neuromuscular",
+      "count": 8
+    },
+    {
+      "topic": "cns_infections",
+      "count": 8
+    }
+  ],
+  "count": 16,
+  "cards": [
+    {
+      "id": "weekly-pmid-42910414",
+      "category": "new_evidence",
+      "isDynamicWeekly": true,
+      "discoveredAt": "2026-12-28T20:41:38.224Z",
+      "rankScore": 111,
+      "studyDesign": "Randomized Trial",
+      "topicId": "ich",
+      "shortName": "Stroke Weekly Pick",
+      "citation": "Patel NM et al. Stroke. 2026 Dec.",
+      "publicationDate": "2026 Dec",
+      "pmid": "42910414",
+      "doi": "10.1161/STROKEAHA.125.055017",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42910414/",
+      "doiUrl": "https://doi.org/10.1161/STROKEAHA.125.055017",
+      "summaryBasis": "Live PubMed XML abstract (auto-structured weekly — verify full text before protocol changes)",
+      "bedsideQuestion": "Association of Hemispheric Laterality With Neurosurgical Intervention in Intracerebral Hemorrhage: A Posthoc Bayesian Analysis of ATACH-2 and ERICH",
+      "quickTake5Min": "Right hemispheric ICH is associated with a higher likelihood of neurosurgical intervention compared with left hemispheric ICH, though 90-day functional outcomes remain similar between groups.",
+      "pico": {
+        "population": "This post hoc analysis included 3477 patients with supratentorial ICH from 2 prospective studies: the ATACH-2 trial (Antihypertensive Treatment of Acute Cerebral Hemorrhage II), conducted at 110 sites in the United States, Japan, China, Taiwan, South Korea, and Germany (2011-2015), and the ERICH study (Ethnic/Racial Variations of…",
+        "intervention": "Clinical focus: Hemispheric laterality influences clinical management in stroke. Given the increasing enthusiasm for surgical management of intracerebral hemorrhage (ICH), we evaluated the association of hemispheric laterality with the likelihood of receiving…",
+        "comparator": "See verified PubMed record / full text for comparator protocol and co-interventions.",
+        "primaryOutcome": "Of 3477 patients, right hemispheric ICH was associated with a higher likelihood of receiving neurosurgical intervention (adjusted odds ratio, 1.65 [95% credible interval, 1.28-2.14]) and external ventricular drain placement (adjusted odds ratio, 1.22 [95% credible interval, 1.04-1.44]) compared with left hemispheric ICH.",
+        "principalLimitation": "Auto-ingested from the verified PubMed XML abstract during the weekly scan; verify full-text bias assessment, protocol adherence, and subgroup comparability before altering ICU standards."
+      },
+      "primaryResult": {
+        "headline": "Right hemispheric ICH is associated with a higher likelihood of neurosurgical intervention compared with left hemispheric ICH, though 90-day functional outcomes remain similar…",
+        "metrics": [
+          {
+            "label": "Study Design",
+            "value": "Randomized Trial"
+          },
+          {
+            "label": "Journal & Date",
+            "value": "Stroke (2026 Dec)"
+          },
+          {
+            "label": "Reported Sample (Abstract)",
+            "value": "3477 patients"
+          },
+          {
+            "label": "Reported Effect Estimate",
+            "value": "orts, and prior specifications"
+          }
+        ],
+        "note": "Of 3477 patients, right hemispheric ICH was associated with a higher likelihood of receiving neurosurgical intervention (adjusted odds ratio, 1.65 [95% credible interval, 1.28-2.14]) and external ventricular drain placement (adjusted odds ratio, 1.22 [95% credible interval, 1.04-1.44]) compared with left hemispheric ICH."
+      },
+      "secondaryExploratory": [
+        "Authors’ abstract conclusion: Right hemispheric ICH is associated with a higher likelihood of neurosurgical intervention compared with left hemispheric ICH, though 90-day functional outcomes remain similar between groups.",
+        "PubMed relevance rank score: 111 (Design +40, Journal +25, Relevance +16, Recency +25)."
+      ],
+      "roundsAction": {
+        "changesPractice": false,
+        "summary": "Weekly abstract alert (verify full text before changing practice): Right hemispheric ICH is associated with a higher likelihood of neurosurgical intervention compared with left hemispheric ICH, though 90-day functional outcomes remain similar between groups."
+      },
+      "externalQuestion": "Critically appraise \"Association of Hemispheric Laterality With Neurosurgical Intervention in Intracerebral Hemorrhage: A Posthoc Bayesian Analysis of ATACH-2 and ERICH\" (Stroke, 2026 Dec, PMID 42910414) for an attending neurointensivist: what are the key limitations, population generalizability, and bedside ICU implications?",
+      "teachOnRounds": {
+        "fellowQuestion": "A fellow brings up \"Association of Hemispheric Laterality With Neurosurgical Intervention in Intracerebral Hemorrhage: A Posthoc Bayesian Analysis of ATACH-2 and ERICH\" (Stroke, 2026 Dec) on morning rounds. Before changing management based on the abstract alone, what methodological checks should you walk through together?",
+        "attendingAnswer": "Verify (1) whether the primary endpoint is patient-centered vs. surrogate, (2) baseline severity and co-interventions vs. your ICU population, (3) absolute risk difference and 95% confidence interval width (not just relative risk or P-value), and (4) adverse events or protocol deviations in the full text (PMID 42910414)."
+      }
+    },
+    {
+      "id": "weekly-pmid-42708556",
+      "category": "new_evidence",
+      "isDynamicWeekly": true,
+      "discoveredAt": "2026-12-28T20:41:38.224Z",
+      "rankScore": 106,
+      "studyDesign": "Randomized Trial",
+      "topicId": "ich",
+      "shortName": "Ann Neurol Weekly Pick",
+      "citation": "Tanaka K et al. Ann Neurol. 2026 Nov.",
+      "publicationDate": "2026 Nov",
+      "pmid": "42708556",
+      "doi": "10.1002/ana.78347",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42708556/",
+      "doiUrl": "https://doi.org/10.1002/ana.78347",
+      "summaryBasis": "Live PubMed XML abstract (auto-structured weekly — verify full text before protocol changes)",
+      "bedsideQuestion": "Non-contrast CT Markers of Hematoma Expansion and Andexanet Response in Factor Xa Inhibitor-Associated Intracerebral Hemorrhage: An Analysis from ANNEXa-I Trial",
+      "quickTake5Min": "In this post hoc analysis of the ANNEXa-I trial (n = 434), we evaluated non-contrast computed tomography (NCCT) markers of hematoma expansion (HE) in factor Xa inhibitor (FXai) -associated intracerebral hemorrhage (ICH). At least one NCCT marker was present in 72.1%, and HE (≥12.5 mL or ≥ 35% increase in hematoma volume) occurred in 31.",
+      "pico": {
+        "population": "See verified PubMed abstract for exact enrollment criteria and setting.",
+        "intervention": "Evaluated in this randomized trial (Ann Neurol, 2026 Nov).",
+        "comparator": "See verified PubMed record / full text for comparator protocol and co-interventions.",
+        "primaryOutcome": "In this post hoc analysis of the ANNEXa-I trial (n = 434), we evaluated non-contrast computed tomography (NCCT) markers of hematoma expansion (HE) in factor Xa inhibitor (FXai) -associated intracerebral hemorrhage (ICH). At least one NCCT marker was present in 72.1%, and HE (≥12.5 mL or ≥ 35% increase in hematoma volume) occurred in 31.8%.",
+        "principalLimitation": "Auto-ingested from the verified PubMed XML abstract during the weekly scan; verify full-text bias assessment, protocol adherence, and subgroup comparability before altering ICU standards."
+      },
+      "primaryResult": {
+        "headline": "Verified Randomized Trial findings from Ann Neurol (2026 Nov)",
+        "metrics": [
+          {
+            "label": "Study Design",
+            "value": "Randomized Trial"
+          },
+          {
+            "label": "Journal & Date",
+            "value": "Ann Neurol (2026 Nov)"
+          },
+          {
+            "label": "Reported Effect Estimate",
+            "value": "or Xa inhibitor (FXai) -associated intracerebral hemorrhage (ICH)"
+          }
+        ],
+        "note": "In this post hoc analysis of the ANNEXa-I trial (n = 434), we evaluated non-contrast computed tomography (NCCT) markers of hematoma expansion (HE) in factor Xa inhibitor (FXai) -associated intracerebral hemorrhage (ICH). At least one NCCT marker was present in 72.1%, and HE (≥12.5 mL or ≥ 35% increase in hematoma volume) occurred in 31.8%."
+      },
+      "secondaryExploratory": [
+        "PubMed relevance rank score: 106 (Design +40, Journal +24, Relevance +12, Recency +25)."
+      ],
+      "roundsAction": {
+        "changesPractice": false,
+        "summary": "Newly indexed in the weekly PubMed scan — open the verified PMID/DOI full text before modifying bedside management."
+      },
+      "externalQuestion": "Critically appraise \"Non-contrast CT Markers of Hematoma Expansion and Andexanet Response in Factor Xa Inhibitor-Associated Intracerebral Hemorrhage: An Analysis from ANNEXa-I Trial\" (Ann Neurol, 2026 Nov, PMID 42708556) for an attending neurointensivist: what are the key limitations, population generalizability, and bedside ICU implications?",
+      "teachOnRounds": {
+        "fellowQuestion": "A fellow brings up \"Non-contrast CT Markers of Hematoma Expansion and Andexanet Response in Factor Xa Inhibitor-Associated Intracerebral Hemorrhage: An Analysis from ANNEXa-I Trial\" (Ann Neurol, 2026 Nov) on morning rounds. Before changing management based on the abstract alone, what methodological checks should you walk through together?",
+        "attendingAnswer": "Verify (1) whether the primary endpoint is patient-centered vs. surrogate, (2) baseline severity and co-interventions vs. your ICU population, (3) absolute risk difference and 95% confidence interval width (not just relative risk or P-value), and (4) adverse events or protocol deviations in the full text (PMID 42708556)."
+      }
+    },
+    {
+      "id": "weekly-pmid-42260043",
+      "category": "new_evidence",
+      "isDynamicWeekly": true,
+      "discoveredAt": "2026-12-28T20:41:38.224Z",
+      "rankScore": 106,
+      "studyDesign": "Randomized Trial",
+      "topicId": "sah",
+      "shortName": "Neurocrit Care Weekly Pick",
+      "citation": "Trevisi G et al. Neurocrit Care. 2026 Dec.",
+      "publicationDate": "2026 Dec",
+      "pmid": "42260043",
+      "doi": "10.1007/s12028-026-02565-5",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42260043/",
+      "doiUrl": "https://doi.org/10.1007/s12028-026-02565-5",
+      "summaryBasis": "Live PubMed XML abstract (auto-structured weekly — verify full text before protocol changes)",
+      "bedsideQuestion": "Safety and Additive Efficacy of Dual CSF Drainage (Ventricular + Lumbar) in Severe Aneurysmal Subarachnoid Hemorrhage: A Secondary Analysis of the EARLYDRAIN Trial",
+      "quickTake5Min": "In patients with high-grade aSAH, the addition of a lumbar drain to an EVD is safe but does not independently mitigate vasospasm or improve functional outcomes when adjusted for injury severity.",
+      "pico": {
+        "population": "This secondary analysis stratified 254 EARLYDRAIN trial participants on the basis of daily intensive care unit (ICU) device records. To minimize selection bias, the isolated LD cohort (n = 43), characterized by significantly milder admission severity (mean Glasgow Coma Scale (GCS) 13.3, p < 0.001), was excluded from efficacy models.",
+        "intervention": "Clinical focus: The EARLYDRAIN trial demonstrated the efficacy of lumbar drainage (LD) in aneurysmal subarachnoid hemorrhage (aSAH) but did not differentiate between patients requiring dual drainage [LD plus external ventricular drainage (EVD)] versus…",
+        "comparator": "See verified PubMed record / full text for comparator protocol and co-interventions.",
+        "primaryOutcome": "Double drainage and isolated EVD groups were well balanced for admission GCS (p = 0.672) and intraventricular hemorrhage prevalence (p = 0.355). Suspected infection rates were similar (47.8% vs. 44.5%, p = 0.631). In multivariable analysis, the drainage strategy (double vs. EVD) was not an independent predictor of clinical vasospasm (OR 1.02, p = 0.",
+        "principalLimitation": "Auto-ingested from the verified PubMed XML abstract during the weekly scan; verify full-text bias assessment, protocol adherence, and subgroup comparability before altering ICU standards."
+      },
+      "primaryResult": {
+        "headline": "In patients with high-grade aSAH, the addition of a lumbar drain to an EVD is safe but does not independently mitigate vasospasm or improve functional outcomes when adjusted for…",
+        "metrics": [
+          {
+            "label": "Study Design",
+            "value": "Randomized Trial"
+          },
+          {
+            "label": "Journal & Date",
+            "value": "Neurocrit Care (2026 Dec)"
+          }
+        ],
+        "note": "Double drainage and isolated EVD groups were well balanced for admission GCS (p = 0.672) and intraventricular hemorrhage prevalence (p = 0.355). Suspected infection rates were similar (47.8% vs. 44.5%, p = 0.631). In multivariable analysis, the drainage strategy (double vs. EVD) was not an independent predictor of clinical vasospasm (OR 1.02, p = 0.950), permanent shunt dependency (OR 0.75, p = 0."
+      },
+      "secondaryExploratory": [
+        "Authors’ abstract conclusion: In patients with high-grade aSAH, the addition of a lumbar drain to an EVD is safe but does not independently mitigate vasospasm or improve functional outcomes when adjusted for injury severity.",
+        "PubMed relevance rank score: 106 (Design +40, Journal +24, Relevance +12, Recency +25)."
+      ],
+      "roundsAction": {
+        "changesPractice": false,
+        "summary": "Weekly abstract alert (verify full text before changing practice): In patients with high-grade aSAH, the addition of a lumbar drain to an EVD is safe but does not independently mitigate vasospasm or improve functional outcomes when adjusted for injury severity."
+      },
+      "externalQuestion": "Critically appraise \"Safety and Additive Efficacy of Dual CSF Drainage (Ventricular + Lumbar) in Severe Aneurysmal Subarachnoid Hemorrhage: A Secondary Analysis of the EARLYDRAIN Trial\" (Neurocrit Care, 2026 Dec, PMID 42260043) for an attending neurointensivist: what are the key limitations, population generalizability, and bedside ICU implications?",
+      "teachOnRounds": {
+        "fellowQuestion": "A fellow brings up \"Safety and Additive Efficacy of Dual CSF Drainage (Ventricular + Lumbar) in Severe Aneurysmal Subarachnoid Hemorrhage: A Secondary Analysis of the EARLYDRAIN Trial\" (Neurocrit Care, 2026 Dec) on morning rounds. Before changing management based on the abstract alone, what methodological checks should you walk through together?",
+        "attendingAnswer": "Verify (1) whether the primary endpoint is patient-centered vs. surrogate, (2) baseline severity and co-interventions vs. your ICU population, (3) absolute risk difference and 95% confidence interval width (not just relative risk or P-value), and (4) adverse events or protocol deviations in the full text (PMID 42260043)."
+      }
+    },
+    {
+      "id": "weekly-pmid-42929656",
+      "category": "new_evidence",
+      "isDynamicWeekly": true,
+      "discoveredAt": "2026-12-28T20:41:38.224Z",
+      "rankScore": 104,
+      "studyDesign": "Randomized Trial",
+      "topicId": "ischemic_stroke",
+      "shortName": "N Engl J Med Weekly Pick",
+      "citation": "Yang P et al. N Engl J Med. 2026 Nov 19.",
+      "publicationDate": "2026 Nov 19",
+      "pmid": "42929656",
+      "doi": "10.1056/NEJMoa2609362",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42929656/",
+      "doiUrl": "https://doi.org/10.1056/NEJMoa2609362",
+      "summaryBasis": "Live PubMed XML abstract (auto-structured weekly — verify full text before protocol changes)",
+      "bedsideQuestion": "Mechanical Thrombectomy 24 to 72 Hours after Large-Vessel Ischemic Stroke",
+      "quickTake5Min": "Among patients who presented 24 to 72 hours after an acute ischemic stroke from large-vessel occlusion of the anterior circulation and had imaging-identified salvageable tissue, endovascular therapy resulted in better functional outcomes than standard care but led to a higher risk of intracranial hemorrhage and death.",
+      "pico": {
+        "population": "We conducted an open-label, randomized trial with blinded outcome assessment at comprehensive stroke centers in China. Patients with acute ischemic stroke from large-vessel occlusion of the anterior circulation and imaging-identified salvageable brain tissue at 24 to 72 hours were assigned to receive endovascular therapy plus standard…",
+        "intervention": "Clinical focus: Endovascular thrombectomy is an established treatment for acute ischemic stroke. Whether the benefit extends to patients with salvageable brain tissue in the infarct who present more than 24 hours after symptom onset or the time when they were…",
+        "comparator": "See verified PubMed record / full text for comparator protocol and co-interventions.",
+        "primaryOutcome": "A total of 336 patients were included in the intention-to-treat population, with 168 assigned to each group. The median time from symptom onset or from the point when the patient was last known to be well to randomization was 38.5 hours.",
+        "principalLimitation": "Auto-ingested from the verified PubMed XML abstract during the weekly scan; verify full-text bias assessment, protocol adherence, and subgroup comparability before altering ICU standards."
+      },
+      "primaryResult": {
+        "headline": "Among patients who presented 24 to 72 hours after an acute ischemic stroke from large-vessel occlusion of the anterior circulation and had imaging-identified salvageable tissue,…",
+        "metrics": [
+          {
+            "label": "Study Design",
+            "value": "Randomized Trial"
+          },
+          {
+            "label": "Journal & Date",
+            "value": "N Engl J Med (2026 Nov 19)"
+          },
+          {
+            "label": "Reported Sample (Abstract)",
+            "value": "total of 336 patients"
+          }
+        ],
+        "note": "A total of 336 patients were included in the intention-to-treat population, with 168 assigned to each group. The median time from symptom onset or from the point when the patient was last known to be well to randomization was 38.5 hours."
+      },
+      "secondaryExploratory": [
+        "Authors’ abstract conclusion: Among patients who presented 24 to 72 hours after an acute ischemic stroke from large-vessel occlusion of the anterior circulation and had imaging-identified salvageable tissue, endovascular therapy resulted in better functional outcomes than standard care but led to a higher risk of intracranial hemorrhage and death.",
+        "PubMed relevance rank score: 104 (Design +40, Journal +30, Relevance +4, Recency +25)."
+      ],
+      "roundsAction": {
+        "changesPractice": false,
+        "summary": "Weekly abstract alert (verify full text before changing practice): Among patients who presented 24 to 72 hours after an acute ischemic stroke from large-vessel occlusion of the anterior circulation and had imaging-identified salvageable tissue, endovascular therapy resulted in better functional outcomes than standard care but led to a higher…"
+      },
+      "externalQuestion": "Critically appraise \"Mechanical Thrombectomy 24 to 72 Hours after Large-Vessel Ischemic Stroke\" (N Engl J Med, 2026 Nov 19, PMID 42929656) for an attending neurointensivist: what are the key limitations, population generalizability, and bedside ICU implications?",
+      "teachOnRounds": {
+        "fellowQuestion": "A fellow brings up \"Mechanical Thrombectomy 24 to 72 Hours after Large-Vessel Ischemic Stroke\" (N Engl J Med, 2026 Nov 19) on morning rounds. Before changing management based on the abstract alone, what methodological checks should you walk through together?",
+        "attendingAnswer": "Verify (1) whether the primary endpoint is patient-centered vs. surrogate, (2) baseline severity and co-interventions vs. your ICU population, (3) absolute risk difference and 95% confidence interval width (not just relative risk or P-value), and (4) adverse events or protocol deviations in the full text (PMID 42929656)."
+      }
+    },
+    {
+      "id": "weekly-pmid-42552475",
+      "category": "new_evidence",
+      "isDynamicWeekly": true,
+      "discoveredAt": "2026-12-28T20:41:38.224Z",
+      "rankScore": 103,
+      "studyDesign": "Practice Guideline",
+      "topicId": "sah",
+      "shortName": "Neurocrit Care Weekly Pick",
+      "citation": "Rowe AS et al. Neurocrit Care. 2026 Oct.",
+      "publicationDate": "2026 Oct",
+      "pmid": "42552475",
+      "doi": "10.1007/s12028-026-02614-z",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42552475/",
+      "doiUrl": "https://doi.org/10.1007/s12028-026-02614-z",
+      "summaryBasis": "Live PubMed XML abstract (auto-structured weekly — verify full text before protocol changes)",
+      "bedsideQuestion": "Guidelines for Seizure Prophylaxis in Patients with Aneurysmal Subarachnoid Hemorrhage: A Statement for Healthcare Professionals from the Neurocritical Care Society",
+      "quickTake5Min": "Overall, the quality of evidence is low, precluding strong recommendations. We suggest that ASM or no ASM may be used in patients hospitalized with aneurysmal subarachnoid hemorrhage (conditional recommendation, low quality of evidence).",
+      "pico": {
+        "population": "We conducted a systematic review and meta-analysis of articles assessing ASM prophylaxis in adults with aneurysmal SAH. The population, intervention, comparator, and outcome (PICO) questions were as follows: (1) Should ASM or no ASM be used in patients hospitalized for aneurysmal subarachnoid hemorrhage who have no history of clinical or…",
+        "intervention": "Clinical focus: There are limited data to guide antiseizure medication (ASM) prophylaxis in patients with aneurysmal subarachnoid hemorrhage (SAH). This results in practice variation in the use and duration of ASM prophylaxis.",
+        "comparator": "See verified PubMed record / full text for comparator protocol and co-interventions.",
+        "primaryOutcome": "The initial literature search yielded 1988 articles, of which 10 formed the basis of the recommendations: Regarding PICO 1, we did not find a significant difference in outcomes of early seizure, adverse events, mortality, or functional outcomes when comparing ASM to no ASM.",
+        "principalLimitation": "Auto-ingested from the verified PubMed XML abstract during the weekly scan; verify full-text bias assessment, protocol adherence, and subgroup comparability before altering ICU standards."
+      },
+      "primaryResult": {
+        "headline": "Overall, the quality of evidence is low, precluding strong recommendations. We suggest that ASM or no ASM may be used in patients hospitalized with aneurysmal subarachnoid…",
+        "metrics": [
+          {
+            "label": "Study Design",
+            "value": "Practice Guideline"
+          },
+          {
+            "label": "Journal & Date",
+            "value": "Neurocrit Care (2026 Oct)"
+          }
+        ],
+        "note": "The initial literature search yielded 1988 articles, of which 10 formed the basis of the recommendations: Regarding PICO 1, we did not find a significant difference in outcomes of early seizure, adverse events, mortality, or functional outcomes when comparing ASM to no ASM."
+      },
+      "secondaryExploratory": [
+        "Authors’ abstract conclusion: Overall, the quality of evidence is low, precluding strong recommendations. We suggest that ASM or no ASM may be used in patients hospitalized with aneurysmal subarachnoid hemorrhage (conditional recommendation, low quality of evidence).",
+        "PubMed relevance rank score: 103 (Design +45, Journal +24, Relevance +4, Recency +25)."
+      ],
+      "roundsAction": {
+        "changesPractice": false,
+        "summary": "Weekly abstract alert (verify full text before changing practice): Overall, the quality of evidence is low, precluding strong recommendations. We suggest that ASM or no ASM may be used in patients hospitalized with aneurysmal subarachnoid hemorrhage (conditional recommendation, low quality of evidence)."
+      },
+      "externalQuestion": "Critically appraise \"Guidelines for Seizure Prophylaxis in Patients with Aneurysmal Subarachnoid Hemorrhage: A Statement for Healthcare Professionals from the Neurocritical Care Society\" (Neurocrit Care, 2026 Oct, PMID 42552475) for an attending neurointensivist: what are the key limitations, population generalizability, and bedside ICU implications?",
+      "teachOnRounds": {
+        "fellowQuestion": "A fellow brings up \"Guidelines for Seizure Prophylaxis in Patients with Aneurysmal Subarachnoid Hemorrhage: A Statement for Healthcare Professionals from the Neurocritical Care Society\" (Neurocrit Care, 2026 Oct) on morning rounds. Before changing management based on the abstract alone, what methodological checks should you walk through together?",
+        "attendingAnswer": "Verify (1) whether the primary endpoint is patient-centered vs. surrogate, (2) baseline severity and co-interventions vs. your ICU population, (3) absolute risk difference and 95% confidence interval width (not just relative risk or P-value), and (4) adverse events or protocol deviations in the full text (PMID 42552475)."
+      }
+    },
+    {
+      "id": "weekly-pmid-42848972",
+      "category": "new_evidence",
+      "isDynamicWeekly": true,
+      "discoveredAt": "2026-12-28T20:41:38.224Z",
+      "rankScore": 102,
+      "studyDesign": "Randomized Trial",
+      "topicId": "ich",
+      "shortName": "Neurology Weekly Pick",
+      "citation": "Ren X et al. Neurology. 2026 Nov 10.",
+      "publicationDate": "2026 Nov 10",
+      "pmid": "42848972",
+      "doi": "10.1212/WNL.0000000000218514",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42848972/",
+      "doiUrl": "https://doi.org/10.1212/WNL.0000000000218514",
+      "summaryBasis": "Live PubMed XML abstract (auto-structured weekly — verify full text before protocol changes)",
+      "bedsideQuestion": "Effects of Blood Pressure Lowering by Hematoma Location in Acute Intracerebral Hemorrhage",
+      "quickTake5Min": "Among 11,288 patients (mean age 62.5 years [SD 12.7]; 4,056 [35.9%] women), 1,141 (10.1%) had lobar ICH, 9,202 (81.5%) had deep ICH and 945 (8.4%) had infratentorial ICH. Compared with deep or infratentorial ICH, lobar ICH occurred in older patients, was less often associated with intraventricular hemorrhage, and had larger hematoma…",
+      "pico": {
+        "population": "We conducted a pooled analysis of individual patient-level data (IPD) from all 4 Intensive Blood Pressure Reduction in Acute Cerebral Hemorrhage Trials (INTERACT) and the second Antihypertensive Treatment of Acute Cerebral Hemorrhage (ATACH-II) trial, which were international, randomized, open, blinded end point assessed, controlled…",
+        "intervention": "Clinical focus: Early intensive blood pressure (BP) lowering is now recognized as an effective approach to improve outcome after acute intracerebral hemorrhage (ICH). However, whether the effect varies by hematoma location is uncertain.",
+        "comparator": "See verified PubMed record / full text for comparator protocol and co-interventions.",
+        "primaryOutcome": "Among 11,288 patients (mean age 62.5 years [SD 12.7]; 4,056 [35.9%] women), 1,141 (10.1%) had lobar ICH, 9,202 (81.5%) had deep ICH and 945 (8.4%) had infratentorial ICH. Compared with deep or infratentorial ICH, lobar ICH occurred in older patients, was less often associated with intraventricular hemorrhage, and had larger hematoma volumes (all p < 0.001).",
+        "principalLimitation": "Auto-ingested from the verified PubMed XML abstract during the weekly scan; verify full-text bias assessment, protocol adherence, and subgroup comparability before altering ICU standards."
+      },
+      "primaryResult": {
+        "headline": "Verified Randomized Trial findings from Neurology (2026 Nov 10)",
+        "metrics": [
+          {
+            "label": "Study Design",
+            "value": "Randomized Trial"
+          },
+          {
+            "label": "Journal & Date",
+            "value": "Neurology (2026 Nov 10)"
+          },
+          {
+            "label": "Reported Sample (Abstract)",
+            "value": "11,288 patients"
+          },
+          {
+            "label": "Reported Effect Estimate",
+            "value": "orial ICH, lobar ICH occurred in older patients, was less often associated with…"
+          }
+        ],
+        "note": "Among 11,288 patients (mean age 62.5 years [SD 12.7]; 4,056 [35.9%] women), 1,141 (10.1%) had lobar ICH, 9,202 (81.5%) had deep ICH and 945 (8.4%) had infratentorial ICH. Compared with deep or infratentorial ICH, lobar ICH occurred in older patients, was less often associated with intraventricular hemorrhage, and had larger hematoma volumes (all p < 0.001)."
+      },
+      "secondaryExploratory": [
+        "PubMed relevance rank score: 102 (Design +40, Journal +24, Relevance +8, Recency +25)."
+      ],
+      "roundsAction": {
+        "changesPractice": false,
+        "summary": "Newly indexed in the weekly PubMed scan — open the verified PMID/DOI full text before modifying bedside management."
+      },
+      "externalQuestion": "Critically appraise \"Effects of Blood Pressure Lowering by Hematoma Location in Acute Intracerebral Hemorrhage\" (Neurology, 2026 Nov 10, PMID 42848972) for an attending neurointensivist: what are the key limitations, population generalizability, and bedside ICU implications?",
+      "teachOnRounds": {
+        "fellowQuestion": "A fellow brings up \"Effects of Blood Pressure Lowering by Hematoma Location in Acute Intracerebral Hemorrhage\" (Neurology, 2026 Nov 10) on morning rounds. Before changing management based on the abstract alone, what methodological checks should you walk through together?",
+        "attendingAnswer": "Verify (1) whether the primary endpoint is patient-centered vs. surrogate, (2) baseline severity and co-interventions vs. your ICU population, (3) absolute risk difference and 95% confidence interval width (not just relative risk or P-value), and (4) adverse events or protocol deviations in the full text (PMID 42848972)."
+      }
+    },
+    {
+      "id": "weekly-pmid-42243426",
+      "category": "new_evidence",
+      "isDynamicWeekly": true,
+      "discoveredAt": "2026-12-28T20:41:38.224Z",
+      "rankScore": 102,
+      "studyDesign": "Randomized Trial",
+      "topicId": "status_epilepticus",
+      "shortName": "Neurocrit Care Weekly Pick",
+      "citation": "Rossetti AO et al. Neurocrit Care. 2026 Dec.",
+      "publicationDate": "2026 Dec",
+      "pmid": "42243426",
+      "doi": "10.1007/s12028-026-02532-0",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42243426/",
+      "doiUrl": "https://doi.org/10.1007/s12028-026-02532-0",
+      "summaryBasis": "Live PubMed XML abstract (auto-structured weekly — verify full text before protocol changes)",
+      "bedsideQuestion": "Status Epilepticus Is Detected Earlier than Seizures on cEEG in Critically Ill Adults",
+      "quickTake5Min": "SE events were detected significantly earlier than short seizures. If confirmed in larger cohorts, and supported by additional data on the relationship between timely seizures/SE detection, treatment and outcome, these findings may aid in optimizing EEG resource allocation.",
+      "pico": {
+        "population": "This is a retrospective analysis of data from the CERTA trial on critically ill adults (NCT03129438), evaluating detection latencies between recording start and short seizures (events lasting < 5 min) vs. status epilepticus [(SE) ≥ 5 min] on cEEG. Results were correlated to prognosis at 6 months (mortality and functional outcome).",
+        "intervention": "Clinical focus: Seizure burden seems to correlate with clinical outcome in critically ill patients. Continuous electroencephalogram (cEEG) is increasingly utilized in this context but is more resource-demanding than routine EEG (rEEG).",
+        "comparator": "See verified PubMed record / full text for comparator protocol and co-interventions.",
+        "primaryOutcome": "Of 364 patients in the trial, 182 received cEEG. SE was detected in 16 [median latency 0 min, interquartile range (IQR) 0-552] and short seizures in 13 (median latency 375 min, IQR 54-1398; p < 0.030). Patients with seizures/SE had higher mortality (24/29 vs. 65/153, p < 0.",
+        "principalLimitation": "Auto-ingested from the verified PubMed XML abstract during the weekly scan; verify full-text bias assessment, protocol adherence, and subgroup comparability before altering ICU standards."
+      },
+      "primaryResult": {
+        "headline": "SE events were detected significantly earlier than short seizures. If confirmed in larger cohorts, and supported by additional data on the relationship between timely seizures/SE…",
+        "metrics": [
+          {
+            "label": "Study Design",
+            "value": "Randomized Trial"
+          },
+          {
+            "label": "Journal & Date",
+            "value": "Neurocrit Care (2026 Dec)"
+          },
+          {
+            "label": "Reported Sample (Abstract)",
+            "value": "364 patients"
+          }
+        ],
+        "note": "Of 364 patients in the trial, 182 received cEEG. SE was detected in 16 [median latency 0 min, interquartile range (IQR) 0-552] and short seizures in 13 (median latency 375 min, IQR 54-1398; p < 0.030). Patients with seizures/SE had higher mortality (24/29 vs. 65/153, p < 0.001) but comparable functional outcome at 6 months compared with those without seizures/SE."
+      },
+      "secondaryExploratory": [
+        "Authors’ abstract conclusion: SE events were detected significantly earlier than short seizures. If confirmed in larger cohorts, and supported by additional data on the relationship between timely seizures/SE detection, treatment and outcome, these findings may aid in optimizing EEG resource allocation.",
+        "PubMed relevance rank score: 102 (Design +40, Journal +24, Relevance +8, Recency +25)."
+      ],
+      "roundsAction": {
+        "changesPractice": false,
+        "summary": "Weekly abstract alert (verify full text before changing practice): SE events were detected significantly earlier than short seizures. If confirmed in larger cohorts, and supported by additional data on the relationship between timely seizures/SE detection, treatment and outcome, these findings may aid in optimizing EEG resource allocation."
+      },
+      "externalQuestion": "Critically appraise \"Status Epilepticus Is Detected Earlier than Seizures on cEEG in Critically Ill Adults\" (Neurocrit Care, 2026 Dec, PMID 42243426) for an attending neurointensivist: what are the key limitations, population generalizability, and bedside ICU implications?",
+      "teachOnRounds": {
+        "fellowQuestion": "A fellow brings up \"Status Epilepticus Is Detected Earlier than Seizures on cEEG in Critically Ill Adults\" (Neurocrit Care, 2026 Dec) on morning rounds. Before changing management based on the abstract alone, what methodological checks should you walk through together?",
+        "attendingAnswer": "Verify (1) whether the primary endpoint is patient-centered vs. surrogate, (2) baseline severity and co-interventions vs. your ICU population, (3) absolute risk difference and 95% confidence interval width (not just relative risk or P-value), and (4) adverse events or protocol deviations in the full text (PMID 42243426)."
+      }
+    },
+    {
+      "id": "weekly-pmid-42573995",
+      "category": "new_evidence",
+      "isDynamicWeekly": true,
+      "discoveredAt": "2026-12-28T20:41:38.224Z",
+      "rankScore": 100,
+      "studyDesign": "Randomized Trial",
+      "topicId": "neuromuscular",
+      "shortName": "JAMA Neurol Weekly Pick",
+      "citation": "Nowak RJ et al. JAMA Neurol. 2026 Oct 01.",
+      "publicationDate": "2026 Oct 01",
+      "pmid": "42573995",
+      "doi": "10.1001/jamaneurol.2026.2558",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42573995/",
+      "doiUrl": "https://doi.org/10.1001/jamaneurol.2026.2558",
+      "summaryBasis": "Live PubMed XML abstract (auto-structured weekly — verify full text before protocol changes)",
+      "bedsideQuestion": "Management of Exacerbations and Rescue Therapy in the Phase 3 Myasthenia Gravis Inebilizumab Trial: A Prespecified Analysis of a Randomized Clinical Trial",
+      "quickTake5Min": "In this prespecified analysis of a randomized clinical trial, inebilizumab treatment reduced exacerbation rate, including RT use, in participants with gMG who underwent a protocol-specified corticosteroid taper during MINT. These findings further support the clinical benefits of inebilizumab in AChR+ and MuSK+ gMG.",
+      "pico": {
+        "population": "MINT was a phase 3, international, randomized, placebo-controlled trial that enrolled participants between August 2020 and November 2023. The randomized controlled period was 52 weeks for the anti-acetylcholine receptor antibody positive (AChR+) subpopulation and 26 weeks for the anti-muscle-specific kinase antibody positive (MuSK+)…",
+        "intervention": "Clinical focus: Uncontrolled generalized myasthenia gravis (gMG) can lead to exacerbations that often warrant rescue therapy (RT) use, especially in moderate to severe cases.",
+        "comparator": "See verified PubMed record / full text for comparator protocol and co-interventions.",
+        "primaryOutcome": "The frequency of exacerbations, defined as myasthenic crisis, worsening of individual MG-ADL scores, or RT use (intravenous immunoglobulin or plasma exchange). MINT enrolled 238 participants. The mean (SD) age at baseline was 47.5 (15.3) years, 144 (61%) were female, and the mean (SD) MG-ADL score was 9.1 (2.8).",
+        "principalLimitation": "Auto-ingested from the verified PubMed XML abstract during the weekly scan; verify full-text bias assessment, protocol adherence, and subgroup comparability before altering ICU standards."
+      },
+      "primaryResult": {
+        "headline": "In this prespecified analysis of a randomized clinical trial, inebilizumab treatment reduced exacerbation rate, including RT use, in participants with gMG who underwent a…",
+        "metrics": [
+          {
+            "label": "Study Design",
+            "value": "Randomized Trial"
+          },
+          {
+            "label": "Journal & Date",
+            "value": "JAMA Neurol (2026 Oct 01)"
+          },
+          {
+            "label": "Reported Sample (Abstract)",
+            "value": "238 participants"
+          }
+        ],
+        "note": "The frequency of exacerbations, defined as myasthenic crisis, worsening of individual MG-ADL scores, or RT use (intravenous immunoglobulin or plasma exchange). MINT enrolled 238 participants. The mean (SD) age at baseline was 47.5 (15.3) years, 144 (61%) were female, and the mean (SD) MG-ADL score was 9.1 (2.8)."
+      },
+      "secondaryExploratory": [
+        "Authors’ abstract conclusion: In this prespecified analysis of a randomized clinical trial, inebilizumab treatment reduced exacerbation rate, including RT use, in participants with gMG who underwent a protocol-specified corticosteroid taper during MINT. These findings further support the clinical benefits of inebilizumab in AChR+ and MuSK+ gMG.",
+        "PubMed relevance rank score: 100 (Design +40, Journal +26, Relevance +4, Recency +25)."
+      ],
+      "roundsAction": {
+        "changesPractice": false,
+        "summary": "Weekly abstract alert (verify full text before changing practice): In this prespecified analysis of a randomized clinical trial, inebilizumab treatment reduced exacerbation rate, including RT use, in participants with gMG who underwent a protocol-specified corticosteroid taper during MINT."
+      },
+      "externalQuestion": "Critically appraise \"Management of Exacerbations and Rescue Therapy in the Phase 3 Myasthenia Gravis Inebilizumab Trial: A Prespecified Analysis of a Randomized Clinical Trial\" (JAMA Neurol, 2026 Oct 01, PMID 42573995) for an attending neurointensivist: what are the key limitations, population generalizability, and bedside ICU implications?",
+      "teachOnRounds": {
+        "fellowQuestion": "A fellow brings up \"Management of Exacerbations and Rescue Therapy in the Phase 3 Myasthenia Gravis Inebilizumab Trial: A Prespecified Analysis of a Randomized Clinical Trial\" (JAMA Neurol, 2026 Oct 01) on morning rounds. Before changing management based on the abstract alone, what methodological checks should you walk through together?",
+        "attendingAnswer": "Verify (1) whether the primary endpoint is patient-centered vs. surrogate, (2) baseline severity and co-interventions vs. your ICU population, (3) absolute risk difference and 95% confidence interval width (not just relative risk or P-value), and (4) adverse events or protocol deviations in the full text (PMID 42573995)."
+      }
+    },
+    {
+      "id": "weekly-pmid-42302399",
+      "category": "new_evidence",
+      "isDynamicWeekly": true,
+      "discoveredAt": "2026-12-28T20:41:38.224Z",
+      "rankScore": 96,
+      "studyDesign": "Randomized Trial",
+      "topicId": "tbi",
+      "shortName": "Crit Care Med Weekly Pick",
+      "citation": "Chesnut RM et al. Crit Care Med. 2026 Sep 01.",
+      "publicationDate": "2026 Sep 01",
+      "pmid": "42302399",
+      "doi": "10.1097/CCM.0000000000007223",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42302399/",
+      "doiUrl": "https://doi.org/10.1097/CCM.0000000000007223",
+      "summaryBasis": "Live PubMed XML abstract (auto-structured weekly — verify full text before protocol changes)",
+      "bedsideQuestion": "Concordance Between Bedside and Electronic Detection of Intracranial Pressure Crises: Insights From the Brain Tissue Oxygen Monitoring and Management in Severe Traumatic Brain Injury II Trial",
+      "quickTake5Min": "Our findings suggest that current methods of clinical identification of B-ICP episodes may not reliably distinguish true episodes of sustained ICP for the most common B-ICP episode type. We suggest developing open-source, real-time, temporally synchronized electronic B-ICP episode definition methods to direct future treatment and…",
+      "pico": {
+        "population": "Post hoc comparison of background-collected continuous E-ICP data to routine B-ICP information during severe TBI management in the Brain Tissue Oxygen Monitoring and Management in Severe TBI (BOOST II) randomized trial. None.",
+        "intervention": "Clinical focus: Traumatic brain injury (TBI) research and intracranial pressure (ICP) management depends on bedside ICP (B-ICP) crisis identification. We analyzed background-collected electronic ICP (E-ICP) data to study the concordance of this identification.",
+        "comparator": "See verified PubMed record / full text for comparator protocol and co-interventions.",
+        "primaryOutcome": "We studied \"minimalist\" B-ICP episodes lasting less than or equal to 60 minutes and requiring only tier 1 treatments (83% of total BOOST II I isolated ICP episodes). Bedside clinicians (BCs) identified and treated 509 minimalist B-ICP episodes, defined by 5 minutes of B-ICP greater than or equal to 20 mm Hg (B-ICP 5 ).",
+        "principalLimitation": "Auto-ingested from the verified PubMed XML abstract during the weekly scan; verify full-text bias assessment, protocol adherence, and subgroup comparability before altering ICU standards."
+      },
+      "primaryResult": {
+        "headline": "Our findings suggest that current methods of clinical identification of B-ICP episodes may not reliably distinguish true episodes of sustained ICP for the most common B-ICP…",
+        "metrics": [
+          {
+            "label": "Study Design",
+            "value": "Randomized Trial"
+          },
+          {
+            "label": "Journal & Date",
+            "value": "Crit Care Med (2026 Sep 01)"
+          }
+        ],
+        "note": "We studied \"minimalist\" B-ICP episodes lasting less than or equal to 60 minutes and requiring only tier 1 treatments (83% of total BOOST II I isolated ICP episodes). Bedside clinicians (BCs) identified and treated 509 minimalist B-ICP episodes, defined by 5 minutes of B-ICP greater than or equal to 20 mm Hg (B-ICP 5 ). Corresponding E-ICP during this defining period (E-ICP 5 ) confirmed only 47% of these."
+      },
+      "secondaryExploratory": [
+        "Authors’ abstract conclusion: Our findings suggest that current methods of clinical identification of B-ICP episodes may not reliably distinguish true episodes of sustained ICP for the most common B-ICP episode type.",
+        "PubMed relevance rank score: 96 (Design +40, Journal +23, Relevance +8, Recency +20)."
+      ],
+      "roundsAction": {
+        "changesPractice": false,
+        "summary": "Weekly abstract alert (verify full text before changing practice): Our findings suggest that current methods of clinical identification of B-ICP episodes may not reliably distinguish true episodes of sustained ICP for the most common B-ICP episode type."
+      },
+      "externalQuestion": "Critically appraise \"Concordance Between Bedside and Electronic Detection of Intracranial Pressure Crises: Insights From the Brain Tissue Oxygen Monitoring and Management in Severe Traumatic Brain Injury II Trial\" (Crit Care Med, 2026 Sep 01, PMID 42302399) for an attending neurointensivist: what are the key limitations, population generalizability, and bedside ICU implications?",
+      "teachOnRounds": {
+        "fellowQuestion": "A fellow brings up \"Concordance Between Bedside and Electronic Detection of Intracranial Pressure Crises: Insights From the Brain Tissue Oxygen Monitoring and Management in Severe Traumatic Brain Injury II Trial\" (Crit Care Med, 2026 Sep 01) on morning rounds. Before changing management based on the abstract alone, what methodological checks should you walk through together?",
+        "attendingAnswer": "Verify (1) whether the primary endpoint is patient-centered vs. surrogate, (2) baseline severity and co-interventions vs. your ICU population, (3) absolute risk difference and 95% confidence interval width (not just relative risk or P-value), and (4) adverse events or protocol deviations in the full text (PMID 42302399)."
+      }
+    },
+    {
+      "id": "weekly-pmid-42953922",
+      "category": "new_evidence",
+      "isDynamicWeekly": true,
+      "discoveredAt": "2026-12-28T20:41:38.224Z",
+      "rankScore": 95,
+      "studyDesign": "Randomized Trial",
+      "topicId": "cardiac_arrest",
+      "shortName": "Stroke Weekly Pick",
+      "citation": "Zhu Y et al. Stroke. 2026 Dec.",
+      "publicationDate": "2026 Dec",
+      "pmid": "42953922",
+      "doi": "10.1161/STROKEAHA.126.057054",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42953922/",
+      "doiUrl": "https://doi.org/10.1161/STROKEAHA.126.057054",
+      "summaryBasis": "Live PubMed XML abstract (auto-structured weekly — verify full text before protocol changes)",
+      "bedsideQuestion": "F2R Polymorphisms and Efficacy of Clopidogrel Initiated Within 72 Hours for Ischemic Stroke",
+      "quickTake5Min": "With the treatment initiated within a time window extended to 72 hours after mild ischemic stroke or transient ischemic attack onset, we found that clopidogrel plus aspirin may reduce the occurrence of new stroke specifically in F2R IVSn-14 T-allele carriers.",
+      "pico": {
+        "population": "This was a secondary analysis of the INSPIRES trial (Intensive Statin and Antiplatelet Therapy for Acute High-Risk Intracranial or Extracranial Atherosclerosis), a randomized clinical trial conducted at 222 centers across China between September 2018 and October 2022.",
+        "intervention": "Clinical focus: The aim of this study was to investigate the association between PAR-1 (protease-activated receptor-1) gene F2R polymorphisms and the efficacy of clopidogrel therapy initiated within a time window extended to 72 hours for mild ischemic stroke…",
+        "comparator": "See verified PubMed record / full text for comparator protocol and co-interventions.",
+        "primaryOutcome": "Among 5791 patients, 1698 (29.3%) were AA homozygotes, and 4093 (70.7%) were the T-allele carriers (AT/TT) for F2R IVSn-14 polymorphisms. Compared with aspirin alone, clopidogrel-aspirin reduced the rate of new stroke in patients with AT/TT genotype (7.1% versus 9.2%; hazard ratio [HR], 0.77 [95% CI, 0.62-0.95]; P=0.",
+        "principalLimitation": "Auto-ingested from the verified PubMed XML abstract during the weekly scan; verify full-text bias assessment, protocol adherence, and subgroup comparability before altering ICU standards."
+      },
+      "primaryResult": {
+        "headline": "With the treatment initiated within a time window extended to 72 hours after mild ischemic stroke or transient ischemic attack onset, we found that clopidogrel plus aspirin may…",
+        "metrics": [
+          {
+            "label": "Study Design",
+            "value": "Randomized Trial"
+          },
+          {
+            "label": "Journal & Date",
+            "value": "Stroke (2026 Dec)"
+          },
+          {
+            "label": "Reported Sample (Abstract)",
+            "value": "5791 patients"
+          }
+        ],
+        "note": "Among 5791 patients, 1698 (29.3%) were AA homozygotes, and 4093 (70.7%) were the T-allele carriers (AT/TT) for F2R IVSn-14 polymorphisms. Compared with aspirin alone, clopidogrel-aspirin reduced the rate of new stroke in patients with AT/TT genotype (7.1% versus 9.2%; hazard ratio [HR], 0.77 [95% CI, 0.62-0.95]; P=0.02) but not in carriers of the AA genotype (7.7% versus 8.1%; HR, 0.95 [95% CI, 0.67-1.33]; P=0."
+      },
+      "secondaryExploratory": [
+        "Authors’ abstract conclusion: With the treatment initiated within a time window extended to 72 hours after mild ischemic stroke or transient ischemic attack onset, we found that clopidogrel plus aspirin may reduce the occurrence of new stroke specifically in F2R IVSn-14 T-allele carriers.",
+        "PubMed relevance rank score: 95 (Design +40, Journal +25, Relevance +0, Recency +25)."
+      ],
+      "roundsAction": {
+        "changesPractice": false,
+        "summary": "Weekly abstract alert (verify full text before changing practice): With the treatment initiated within a time window extended to 72 hours after mild ischemic stroke or transient ischemic attack onset, we found that clopidogrel plus aspirin may reduce the occurrence of new stroke specifically in F2R IVSn-14 T-allele carriers."
+      },
+      "externalQuestion": "Critically appraise \"F2R Polymorphisms and Efficacy of Clopidogrel Initiated Within 72 Hours for Ischemic Stroke\" (Stroke, 2026 Dec, PMID 42953922) for an attending neurointensivist: what are the key limitations, population generalizability, and bedside ICU implications?",
+      "teachOnRounds": {
+        "fellowQuestion": "A fellow brings up \"F2R Polymorphisms and Efficacy of Clopidogrel Initiated Within 72 Hours for Ischemic Stroke\" (Stroke, 2026 Dec) on morning rounds. Before changing management based on the abstract alone, what methodological checks should you walk through together?",
+        "attendingAnswer": "Verify (1) whether the primary endpoint is patient-centered vs. surrogate, (2) baseline severity and co-interventions vs. your ICU population, (3) absolute risk difference and 95% confidence interval width (not just relative risk or P-value), and (4) adverse events or protocol deviations in the full text (PMID 42953922)."
+      }
+    },
+    {
+      "id": "weekly-pmid-42507440",
+      "category": "new_evidence",
+      "isDynamicWeekly": true,
+      "discoveredAt": "2026-12-28T20:41:38.224Z",
+      "rankScore": 95,
+      "studyDesign": "Randomized Trial",
+      "topicId": "neuromuscular",
+      "shortName": "JAMA Neurol Weekly Pick",
+      "citation": "Gwathmey KG et al. JAMA Neurol. 2026 Sep 01.",
+      "publicationDate": "2026 Sep 01",
+      "pmid": "42507440",
+      "doi": "10.1001/jamaneurol.2026.2333",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42507440/",
+      "doiUrl": "https://doi.org/10.1001/jamaneurol.2026.2333",
+      "summaryBasis": "Live PubMed XML abstract (auto-structured weekly — verify full text before protocol changes)",
+      "bedsideQuestion": "Efficacy and Safety of Gefurulimab in Generalized Myasthenia Gravis: The PREVAIL Phase 3 Randomized Clinical Trial",
+      "quickTake5Min": "Gefurulimab demonstrated both early and sustained clinical benefit in AChR-Ab+ gMG and was well tolerated, supporting its potential as a convenient, once-weekly, self-administered treatment regimen.",
+      "pico": {
+        "population": "This randomized clinical trial, PREVAIL, was a phase 3, double-blind, placebo-controlled study conducted at 113 sites in 20 countries. Patients were screened and randomized from November 2022 to November 2024; the randomized controlled treatment period was 26 weeks.",
+        "intervention": "Clinical focus: Gefurulimab is a novel dual-binding nanobody that blocks complement component 5 activation. Complement activation is a key pathogenic mechanism in anti-acetylcholine receptor antibody-positive (AChR-Ab+) generalized myasthenia gravis (gMG).",
+        "comparator": "See verified PubMed record / full text for comparator protocol and co-interventions.",
+        "primaryOutcome": "The primary end point was change from baseline in MG-ADL total score at week 26. The key secondary end point was change from baseline in Quantitative Myasthenia Gravis (QMG) total score at week 26. Safety was also assessed.",
+        "principalLimitation": "Auto-ingested from the verified PubMed XML abstract during the weekly scan; verify full-text bias assessment, protocol adherence, and subgroup comparability before altering ICU standards."
+      },
+      "primaryResult": {
+        "headline": "Gefurulimab demonstrated both early and sustained clinical benefit in AChR-Ab+ gMG and was well tolerated, supporting its potential as a convenient, once-weekly, self-administered…",
+        "metrics": [
+          {
+            "label": "Study Design",
+            "value": "Randomized Trial"
+          },
+          {
+            "label": "Journal & Date",
+            "value": "JAMA Neurol (2026 Sep 01)"
+          },
+          {
+            "label": "Reported Sample (Abstract)",
+            "value": "405 patients"
+          }
+        ],
+        "note": "The primary end point was change from baseline in MG-ADL total score at week 26. The key secondary end point was change from baseline in Quantitative Myasthenia Gravis (QMG) total score at week 26. Safety was also assessed. Of 405 patients screened, 145 were excluded; 260 met eligibility criteria and were randomized (gefurulimab, n = 131; placebo, n = 129); 249 patients completed the 26-week randomized controlled…"
+      },
+      "secondaryExploratory": [
+        "Authors’ abstract conclusion: Gefurulimab demonstrated both early and sustained clinical benefit in AChR-Ab+ gMG and was well tolerated, supporting its potential as a convenient, once-weekly, self-administered treatment regimen.",
+        "PubMed relevance rank score: 95 (Design +40, Journal +26, Relevance +4, Recency +20)."
+      ],
+      "roundsAction": {
+        "changesPractice": false,
+        "summary": "Weekly abstract alert (verify full text before changing practice): Gefurulimab demonstrated both early and sustained clinical benefit in AChR-Ab+ gMG and was well tolerated, supporting its potential as a convenient, once-weekly, self-administered treatment regimen."
+      },
+      "externalQuestion": "Critically appraise \"Efficacy and Safety of Gefurulimab in Generalized Myasthenia Gravis: The PREVAIL Phase 3 Randomized Clinical Trial\" (JAMA Neurol, 2026 Sep 01, PMID 42507440) for an attending neurointensivist: what are the key limitations, population generalizability, and bedside ICU implications?",
+      "teachOnRounds": {
+        "fellowQuestion": "A fellow brings up \"Efficacy and Safety of Gefurulimab in Generalized Myasthenia Gravis: The PREVAIL Phase 3 Randomized Clinical Trial\" (JAMA Neurol, 2026 Sep 01) on morning rounds. Before changing management based on the abstract alone, what methodological checks should you walk through together?",
+        "attendingAnswer": "Verify (1) whether the primary endpoint is patient-centered vs. surrogate, (2) baseline severity and co-interventions vs. your ICU population, (3) absolute risk difference and 95% confidence interval width (not just relative risk or P-value), and (4) adverse events or protocol deviations in the full text (PMID 42507440)."
+      }
+    },
+    {
+      "id": "weekly-pmid-42851210",
+      "category": "new_evidence",
+      "isDynamicWeekly": true,
+      "discoveredAt": "2026-12-28T20:41:38.224Z",
+      "rankScore": 95,
+      "studyDesign": "Practice Guideline",
+      "topicId": "cns_infections",
+      "shortName": "Eur J Neurol Weekly Pick",
+      "citation": "Granerod J et al. Eur J Neurol. 2026 Oct.",
+      "publicationDate": "2026 Oct",
+      "pmid": "42851210",
+      "doi": "10.1111/ene.70647",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42851210/",
+      "doiUrl": "https://doi.org/10.1111/ene.70647",
+      "summaryBasis": "Live PubMed XML abstract (auto-structured weekly — verify full text before protocol changes)",
+      "bedsideQuestion": "Diagnosis and Management of Infectious Encephalitis in Adults: Guidelines From the European Academy of Neurology and European Society of Clinical Microbiology and Infectious Diseases",
+      "quickTake5Min": "Given the clinical severity and public health importance of this condition, the paucity of high-quality evidence is striking. Transnational, large-scale research in infective encephalitis is encouraged.",
+      "pico": {
+        "population": "These guidelines were developed jointly with the support of two European specialist medical organisations. Clinical questions were prioritised and formulated in PICO format. A systematic literature search was conducted for each question, and the quality of evidence was assessed using standardised tools.",
+        "intervention": "Clinical focus: Encephalitis is difficult to diagnose and manage, posing a challenge to clinicians. Since the last European guidelines were published in 2010, novel causes have emerged, diagnostic processes have evolved and treatments assessed which need to…",
+        "comparator": "See verified PubMed record / full text for comparator protocol and co-interventions.",
+        "primaryOutcome": "Sixteen questions were considered, with two recommendations reached: for initiation of intravenous aciclovir as soon as possible upon suspicion of encephalitis and against replacing pathogen-specific polymerase chain reaction (PCR) testing of cerebrospinal fluid (CSF) with multiplex CSF PCR panels for diagnosis of adult patients with suspected infectious…",
+        "principalLimitation": "Auto-ingested from the verified PubMed XML abstract during the weekly scan; verify full-text bias assessment, protocol adherence, and subgroup comparability before altering ICU standards."
+      },
+      "primaryResult": {
+        "headline": "Given the clinical severity and public health importance of this condition, the paucity of high-quality evidence is striking.",
+        "metrics": [
+          {
+            "label": "Study Design",
+            "value": "Practice Guideline"
+          },
+          {
+            "label": "Journal & Date",
+            "value": "Eur J Neurol (2026 Oct)"
+          },
+          {
+            "label": "Reported Effect Estimate",
+            "value": "or initiation of intravenous aciclovir as soon as possible upon suspicion of"
+          }
+        ],
+        "note": "Sixteen questions were considered, with two recommendations reached: for initiation of intravenous aciclovir as soon as possible upon suspicion of encephalitis and against replacing pathogen-specific polymerase chain reaction (PCR) testing of cerebrospinal fluid (CSF) with multiplex CSF PCR panels for diagnosis of adult patients with suspected infectious encephalitis."
+      },
+      "secondaryExploratory": [
+        "Authors’ abstract conclusion: Given the clinical severity and public health importance of this condition, the paucity of high-quality evidence is striking. Transnational, large-scale research in infective encephalitis is encouraged.",
+        "PubMed relevance rank score: 95 (Design +45, Journal +20, Relevance +0, Recency +25)."
+      ],
+      "roundsAction": {
+        "changesPractice": false,
+        "summary": "Weekly abstract alert (verify full text before changing practice): Given the clinical severity and public health importance of this condition, the paucity of high-quality evidence is striking. Transnational, large-scale research in infective encephalitis is encouraged."
+      },
+      "externalQuestion": "Critically appraise \"Diagnosis and Management of Infectious Encephalitis in Adults: Guidelines From the European Academy of Neurology and European Society of Clinical Microbiology and Infectious Diseases\" (Eur J Neurol, 2026 Oct, PMID 42851210) for an attending neurointensivist: what are the key limitations, population generalizability, and bedside ICU implications?",
+      "teachOnRounds": {
+        "fellowQuestion": "A fellow brings up \"Diagnosis and Management of Infectious Encephalitis in Adults: Guidelines From the European Academy of Neurology and European Society of Clinical Microbiology and Infectious Diseases\" (Eur J Neurol, 2026 Oct) on morning rounds. Before changing management based on the abstract alone, what methodological checks should you walk through together?",
+        "attendingAnswer": "Verify (1) whether the primary endpoint is patient-centered vs. surrogate, (2) baseline severity and co-interventions vs. your ICU population, (3) absolute risk difference and 95% confidence interval width (not just relative risk or P-value), and (4) adverse events or protocol deviations in the full text (PMID 42851210)."
+      }
+    },
+    {
+      "id": "weekly-pmid-42043793",
+      "category": "new_evidence",
+      "isDynamicWeekly": true,
+      "discoveredAt": "2026-12-28T20:41:38.224Z",
+      "rankScore": 94,
+      "studyDesign": "Randomized Trial",
+      "topicId": "neuromuscular",
+      "shortName": "JAMA Neurol Weekly Pick",
+      "citation": "Saccà F et al. JAMA Neurol. 2026 Jun 01.",
+      "publicationDate": "2026 Jun 01",
+      "pmid": "42043793",
+      "doi": "10.1001/jamaneurol.2026.0902",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42043793/",
+      "doiUrl": "https://doi.org/10.1001/jamaneurol.2026.0902",
+      "summaryBasis": "Live PubMed XML abstract (auto-structured weekly — verify full text before protocol changes)",
+      "bedsideQuestion": "Efficacy and Safety of Vemircopan in Generalized Myasthenia Gravis: A Randomized Clinical Trial",
+      "quickTake5Min": "In this double-blind, parallel-group, placebo-controlled phase 2 randomized clinical trial, vemircopan did not meet the prespecified threshold for efficacy, and consequently, the study was terminated.",
+      "pico": {
+        "population": "This double-blind, parallel-group, placebo-controlled phase 2 randomized clinical trial was conducted between April 14, 2022, and April 3, 2024, at 60 sites across 8 countries. Adults with AChR-Ab+ gMG, Myasthenia Gravis-Activities of Daily Living (MG-ADL) score of 5 or greater, and Myasthenia Gravis Foundation of America classes II…",
+        "intervention": "Clinical focus: Inhibition of terminal complement component 5 has proven effective in acetylcholine receptor antibody-positive (AChR-Ab+) generalized myasthenia gravis (gMG) but requires intravenous or daily subcutaneous administration and is associated with…",
+        "comparator": "See verified PubMed record / full text for comparator protocol and co-interventions.",
+        "primaryOutcome": "The primary end point was the proportion of participants achieving a 2-point or greater reduction in MG-ADL total score from baseline for 4 consecutive weeks, without rescue therapy, during the 8-week, double-blind primary evaluation period.",
+        "principalLimitation": "Auto-ingested from the verified PubMed XML abstract during the weekly scan; verify full-text bias assessment, protocol adherence, and subgroup comparability before altering ICU standards."
+      },
+      "primaryResult": {
+        "headline": "In this double-blind, parallel-group, placebo-controlled phase 2 randomized clinical trial, vemircopan did not meet the prespecified threshold for efficacy, and consequently, the…",
+        "metrics": [
+          {
+            "label": "Study Design",
+            "value": "Randomized Trial"
+          },
+          {
+            "label": "Journal & Date",
+            "value": "JAMA Neurol (2026 Jun 01)"
+          },
+          {
+            "label": "Reported Sample (Abstract)",
+            "value": "99 individuals"
+          },
+          {
+            "label": "Reported Effect Estimate",
+            "value": "ortion of participants achieving a 2-point or greater reductio"
+          }
+        ],
+        "note": "The primary end point was the proportion of participants achieving a 2-point or greater reduction in MG-ADL total score from baseline for 4 consecutive weeks, without rescue therapy, during the 8-week, double-blind primary evaluation period."
+      },
+      "secondaryExploratory": [
+        "Authors’ abstract conclusion: In this double-blind, parallel-group, placebo-controlled phase 2 randomized clinical trial, vemircopan did not meet the prespecified threshold for efficacy, and consequently, the study was terminated.",
+        "PubMed relevance rank score: 94 (Design +40, Journal +26, Relevance +8, Recency +15)."
+      ],
+      "roundsAction": {
+        "changesPractice": false,
+        "summary": "Weekly abstract alert (verify full text before changing practice): In this double-blind, parallel-group, placebo-controlled phase 2 randomized clinical trial, vemircopan did not meet the prespecified threshold for efficacy, and consequently, the study was terminated."
+      },
+      "externalQuestion": "Critically appraise \"Efficacy and Safety of Vemircopan in Generalized Myasthenia Gravis: A Randomized Clinical Trial\" (JAMA Neurol, 2026 Jun 01, PMID 42043793) for an attending neurointensivist: what are the key limitations, population generalizability, and bedside ICU implications?",
+      "teachOnRounds": {
+        "fellowQuestion": "A fellow brings up \"Efficacy and Safety of Vemircopan in Generalized Myasthenia Gravis: A Randomized Clinical Trial\" (JAMA Neurol, 2026 Jun 01) on morning rounds. Before changing management based on the abstract alone, what methodological checks should you walk through together?",
+        "attendingAnswer": "Verify (1) whether the primary endpoint is patient-centered vs. surrogate, (2) baseline severity and co-interventions vs. your ICU population, (3) absolute risk difference and 95% confidence interval width (not just relative risk or P-value), and (4) adverse events or protocol deviations in the full text (PMID 42043793)."
+      }
+    },
+    {
+      "id": "weekly-pmid-42210338",
+      "category": "new_evidence",
+      "isDynamicWeekly": true,
+      "discoveredAt": "2026-12-28T20:41:38.224Z",
+      "rankScore": 93,
+      "studyDesign": "Randomized Trial",
+      "topicId": "tbi",
+      "shortName": "Crit Care Weekly Pick",
+      "citation": "Murcia-Gubianas C et al. Crit Care. 2026 May 28.",
+      "publicationDate": "2026 May 28",
+      "pmid": "42210338",
+      "doi": "10.1186/s13054-026-06101-x",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42210338/",
+      "doiUrl": "https://doi.org/10.1186/s13054-026-06101-x",
+      "summaryBasis": "Live PubMed XML abstract (auto-structured weekly — verify full text before protocol changes)",
+      "bedsideQuestion": "Early inhaled isoflurane sedation in neurocritical patients with invasive intracranial pressure monitoring: the NEURO-CONDA randomized pilot trial",
+      "quickTake5Min": "In this randomized pilot trial, early sedation with isoflurane was feasible and achieved reliable deep sedation without compromising intracranial or cerebral perfusion parameters in invasively monitored neurocritical patients without intracranial hypertension.",
+      "pico": {
+        "population": "NEURO-CONDA is a phase IV, randomized, open-label, parallel-group pilot trial conducted in a tertiary ICU (May 2024-October 2025). Adult neurocritical patients requiring ICP monitoring and without intracranial hypertension were randomized to receive either propofol or isoflurane.",
+        "intervention": "Clinical focus: Evidence on inhaled sedation in neurocritically ill patients remains limited, mainly due to concerns about potential increases in intracranial pressure (ICP).",
+        "comparator": "See verified PubMed record / full text for comparator protocol and co-interventions.",
+        "primaryOutcome": "Thirty patients were included (15 per group), and baseline characteristics were comparable; 19 had traumatic brain injury. Sedation efficacy was 100% in both groups throughout the study period. No serious ADRs occurred. ICP and CPP remained stable throughout the study period without requiring higher doses of vasopressors in the isoflurane sedated group.",
+        "principalLimitation": "Auto-ingested from the verified PubMed XML abstract during the weekly scan; verify full-text bias assessment, protocol adherence, and subgroup comparability before altering ICU standards."
+      },
+      "primaryResult": {
+        "headline": "In this randomized pilot trial, early sedation with isoflurane was feasible and achieved reliable deep sedation without compromising intracranial or cerebral perfusion parameters…",
+        "metrics": [
+          {
+            "label": "Study Design",
+            "value": "Randomized Trial"
+          },
+          {
+            "label": "Journal & Date",
+            "value": "Crit Care (2026 May 28)"
+          }
+        ],
+        "note": "Thirty patients were included (15 per group), and baseline characteristics were comparable; 19 had traumatic brain injury. Sedation efficacy was 100% in both groups throughout the study period. No serious ADRs occurred. ICP and CPP remained stable throughout the study period without requiring higher doses of vasopressors in the isoflurane sedated group."
+      },
+      "secondaryExploratory": [
+        "Authors’ abstract conclusion: In this randomized pilot trial, early sedation with isoflurane was feasible and achieved reliable deep sedation without compromising intracranial or cerebral perfusion parameters in invasively monitored neurocritical patients without intracranial hypertension.",
+        "PubMed relevance rank score: 93 (Design +40, Journal +21, Relevance +12, Recency +15)."
+      ],
+      "roundsAction": {
+        "changesPractice": false,
+        "summary": "Weekly abstract alert (verify full text before changing practice): In this randomized pilot trial, early sedation with isoflurane was feasible and achieved reliable deep sedation without compromising intracranial or cerebral perfusion parameters in invasively monitored neurocritical patients without intracranial hypertension."
+      },
+      "externalQuestion": "Critically appraise \"Early inhaled isoflurane sedation in neurocritical patients with invasive intracranial pressure monitoring: the NEURO-CONDA randomized pilot trial\" (Crit Care, 2026 May 28, PMID 42210338) for an attending neurointensivist: what are the key limitations, population generalizability, and bedside ICU implications?",
+      "teachOnRounds": {
+        "fellowQuestion": "A fellow brings up \"Early inhaled isoflurane sedation in neurocritical patients with invasive intracranial pressure monitoring: the NEURO-CONDA randomized pilot trial\" (Crit Care, 2026 May 28) on morning rounds. Before changing management based on the abstract alone, what methodological checks should you walk through together?",
+        "attendingAnswer": "Verify (1) whether the primary endpoint is patient-centered vs. surrogate, (2) baseline severity and co-interventions vs. your ICU population, (3) absolute risk difference and 95% confidence interval width (not just relative risk or P-value), and (4) adverse events or protocol deviations in the full text (PMID 42210338)."
+      }
+    },
+    {
+      "id": "weekly-pmid-42962168",
+      "category": "new_evidence",
+      "isDynamicWeekly": true,
+      "discoveredAt": "2026-12-28T20:41:38.224Z",
+      "rankScore": 92,
+      "studyDesign": "Systematic Review",
+      "topicId": "ich",
+      "shortName": "Neurology Weekly Pick",
+      "citation": "Payne T et al. Neurology. 2026 Nov 24.",
+      "publicationDate": "2026 Nov 24",
+      "pmid": "42962168",
+      "doi": "10.1212/WNL.0000000000218590",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42962168/",
+      "doiUrl": "https://doi.org/10.1212/WNL.0000000000218590",
+      "summaryBasis": "Live PubMed XML abstract (auto-structured weekly — verify full text before protocol changes)",
+      "bedsideQuestion": "Maternal and Fetal Safety Outcomes of Thrombolytics for Ischemic Stroke in Pregnancy: A Systematic Review and Aggregated Case Series",
+      "quickTake5Min": "We included 123 studies of 216 patients (median age 31 years) treated with thrombolytics during pregnancy, of whom 85 had ischemic stroke. Six of the 32 total fetal deaths were deemed likely to be causally related to thrombolytics (3 in stroke). The risk of miscarriage in our thrombolysis population was 12.",
+      "pico": {
+        "population": "We used the PRISMA and MOOSE guidelines to conduct the review. We searched 3 databases (OVID Medline, EMBASE, Scopus) for studies published up to October 2025. We analyzed outcomes in a Bayesian aggregated case series to compare rates of adverse outcomes in our cohort with those in the general population.",
+        "intervention": "Clinical focus: The safety of intravenous thrombolytics for ischemic stroke in pregnancy is largely unknown. We performed a systematic review to identify published use of thrombolytics for stroke during pregnancy, with the aim of assessing maternal and fetal…",
+        "comparator": "See verified PubMed record / full text for comparator protocol and co-interventions.",
+        "primaryOutcome": "We included 123 studies of 216 patients (median age 31 years) treated with thrombolytics during pregnancy, of whom 85 had ischemic stroke. Six of the 32 total fetal deaths were deemed likely to be causally related to thrombolytics (3 in stroke). The risk of miscarriage in our thrombolysis population was 12.4% higher (95% credible interval [CrI]: 2.6%, 23.",
+        "principalLimitation": "Auto-ingested from the verified PubMed XML abstract during the weekly scan; verify full-text bias assessment, protocol adherence, and subgroup comparability before altering ICU standards."
+      },
+      "primaryResult": {
+        "headline": "Verified Systematic Review findings from Neurology (2026 Nov 24)",
+        "metrics": [
+          {
+            "label": "Study Design",
+            "value": "Systematic Review"
+          },
+          {
+            "label": "Journal & Date",
+            "value": "Neurology (2026 Nov 24)"
+          },
+          {
+            "label": "Reported Sample (Abstract)",
+            "value": "123 studies"
+          }
+        ],
+        "note": "We included 123 studies of 216 patients (median age 31 years) treated with thrombolytics during pregnancy, of whom 85 had ischemic stroke. Six of the 32 total fetal deaths were deemed likely to be causally related to thrombolytics (3 in stroke). The risk of miscarriage in our thrombolysis population was 12.4% higher (95% credible interval [CrI]: 2.6%, 23."
+      },
+      "secondaryExploratory": [
+        "PubMed relevance rank score: 92 (Design +30, Journal +24, Relevance +8, Recency +25)."
+      ],
+      "roundsAction": {
+        "changesPractice": false,
+        "summary": "Newly indexed in the weekly PubMed scan — open the verified PMID/DOI full text before modifying bedside management."
+      },
+      "externalQuestion": "Critically appraise \"Maternal and Fetal Safety Outcomes of Thrombolytics for Ischemic Stroke in Pregnancy: A Systematic Review and Aggregated Case Series\" (Neurology, 2026 Nov 24, PMID 42962168) for an attending neurointensivist: what are the key limitations, population generalizability, and bedside ICU implications?",
+      "teachOnRounds": {
+        "fellowQuestion": "A fellow brings up \"Maternal and Fetal Safety Outcomes of Thrombolytics for Ischemic Stroke in Pregnancy: A Systematic Review and Aggregated Case Series\" (Neurology, 2026 Nov 24) on morning rounds. Before changing management based on the abstract alone, what methodological checks should you walk through together?",
+        "attendingAnswer": "Verify (1) whether the primary endpoint is patient-centered vs. surrogate, (2) baseline severity and co-interventions vs. your ICU population, (3) absolute risk difference and 95% confidence interval width (not just relative risk or P-value), and (4) adverse events or protocol deviations in the full text (PMID 42962168)."
+      }
+    },
+    {
+      "id": "weekly-pmid-42414767",
+      "category": "new_evidence",
+      "isDynamicWeekly": true,
+      "discoveredAt": "2026-12-28T20:41:38.224Z",
+      "rankScore": 92,
+      "studyDesign": "Systematic Review",
+      "topicId": "tbi",
+      "shortName": "Neurocrit Care Weekly Pick",
+      "citation": "Cueva-Cañola LE et al. Neurocrit Care. 2026 Dec.",
+      "publicationDate": "2026 Dec",
+      "pmid": "42414767",
+      "doi": "10.1007/s12028-026-02555-7",
+      "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42414767/",
+      "doiUrl": "https://doi.org/10.1007/s12028-026-02555-7",
+      "summaryBasis": "Live PubMed XML abstract (auto-structured weekly — verify full text before protocol changes)",
+      "bedsideQuestion": "Impact of Invasive Intracranial Pressure Monitoring on Outcomes in Older Adults with Severe Traumatic Brain Injury: A Systematic Review and Meta-Analysis",
+      "quickTake5Min": "In older adults with severe TBI, ICPM was not associated with improved survival or discharge outcomes but was linked to increased ICU utilization. These results may inform clinical decision-making when balancing potential benefits and burdens of invasive monitoring in older patients, given the limited certainty of available evidence.",
+      "pico": {
+        "population": "We searched PubMed, Embase, Web of Science, and Cochrane from inception to 17 November 2025 (CRD420251208512). Studies enrolling older adults (> 55 years) with severe TBI, defined as Glasgow Coma Scale (GCS) ≤ 8, comparing management with versus without ICPM were included.",
+        "intervention": "Clinical focus: The benefit of invasive intracranial pressure monitoring (ICPM) in older adults with severe traumatic brain injury (TBI) remains uncertain.",
+        "comparator": "See verified PubMed record / full text for comparator protocol and co-interventions.",
+        "primaryOutcome": "Six observational cohort studies including 12,282 patients were analyzed; 34.5% underwent ICPM. Mean age was 71.6 ± 9.1 years and mean GCS was 4.0 ± 2.2. ICPM was not associated with reduced in-hospital mortality (OR = 0.83, 95% CI 0.44-1.58) or improved favorable discharge (OR = 1.04, 95% CI 0.47-2.26). Hospital LOS did not differ significantly (MD = 7.",
+        "principalLimitation": "Auto-ingested from the verified PubMed XML abstract during the weekly scan; verify full-text bias assessment, protocol adherence, and subgroup comparability before altering ICU standards."
+      },
+      "primaryResult": {
+        "headline": "In older adults with severe TBI, ICPM was not associated with improved survival or discharge outcomes but was linked to increased ICU utilization.",
+        "metrics": [
+          {
+            "label": "Study Design",
+            "value": "Systematic Review"
+          },
+          {
+            "label": "Journal & Date",
+            "value": "Neurocrit Care (2026 Dec)"
+          },
+          {
+            "label": "Reported Sample (Abstract)",
+            "value": "12,282 patients"
+          }
+        ],
+        "note": "Six observational cohort studies including 12,282 patients were analyzed; 34.5% underwent ICPM. Mean age was 71.6 ± 9.1 years and mean GCS was 4.0 ± 2.2. ICPM was not associated with reduced in-hospital mortality (OR = 0.83, 95% CI 0.44-1.58) or improved favorable discharge (OR = 1.04, 95% CI 0.47-2.26). Hospital LOS did not differ significantly (MD = 7.13 days, 95% CI - 0.56 to 14.82)."
+      },
+      "secondaryExploratory": [
+        "Authors’ abstract conclusion: In older adults with severe TBI, ICPM was not associated with improved survival or discharge outcomes but was linked to increased ICU utilization. These results may inform clinical decision-making when balancing potential benefits and burdens of invasive monitoring in older patients, given the limited certainty of…",
+        "PubMed relevance rank score: 92 (Design +30, Journal +24, Relevance +8, Recency +25)."
+      ],
+      "roundsAction": {
+        "changesPractice": false,
+        "summary": "Weekly abstract alert (verify full text before changing practice): In older adults with severe TBI, ICPM was not associated with improved survival or discharge outcomes but was linked to increased ICU utilization. These results may inform clinical decision-making when balancing potential benefits and burdens of invasive monitoring in older…"
+      },
+      "externalQuestion": "Critically appraise \"Impact of Invasive Intracranial Pressure Monitoring on Outcomes in Older Adults with Severe Traumatic Brain Injury: A Systematic Review and Meta-Analysis\" (Neurocrit Care, 2026 Dec, PMID 42414767) for an attending neurointensivist: what are the key limitations, population generalizability, and bedside ICU implications?",
+      "teachOnRounds": {
+        "fellowQuestion": "A fellow brings up \"Impact of Invasive Intracranial Pressure Monitoring on Outcomes in Older Adults with Severe Traumatic Brain Injury: A Systematic Review and Meta-Analysis\" (Neurocrit Care, 2026 Dec) on morning rounds. Before changing management based on the abstract alone, what methodological checks should you walk through together?",
+        "attendingAnswer": "Verify (1) whether the primary endpoint is patient-centered vs. surrogate, (2) baseline severity and co-interventions vs. your ICU population, (3) absolute risk difference and 95% confidence interval width (not just relative risk or P-value), and (4) adverse events or protocol deviations in the full text (PMID 42414767)."
+      }
+    }
+  ]
+}
